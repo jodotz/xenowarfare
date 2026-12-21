@@ -1,4 +1,6 @@
-# Xenowarfare BETA version 0.4.1.1
+<p align="center">
+  <img src="XenoWarfare.ico" width="128" alt="Xenowarfare icon">
+</p># Xenowarfare BETA version 0.4.1.1
 
 A top-down co-op shooter about a squad of armoured troopers holding the line against waves of Grophemites, an alien bug swarm that has overrun the Annex 06 research facility. Play solo with AI squadmates or team up online with up to 3 friends.
 
