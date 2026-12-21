@@ -40,21 +40,21 @@ The **Scout** has a bug radar: every bug shows up as a red dot on its minimap, e
 Each class has its own armour design: the Scout runs light with slim shoulders and a scarf, the Soldier wears heavy layered plating, the Demolitionist has a blast collar, face shield and grenade bandolier, and the Exterminator carries twin fuel tanks and a respirator. Each class remembers its own perks and weapon picks. Every class starts with the Ion Blade and Blast Grenades. Each loadout has four slots (primary, secondary, melee and throwable), and you can swap any of them in the Class tent or the Armory's Loadout tab. Saved loadouts remember all four.
 
 ### Weapons
-- **Kestrel SMG:** very fast-firing (9.1 shots/s), 30-round magazine, quick 1.0 s reload.
-- **Magnetic Shotgun:** huge close-range damage and knockback, 6 shells. Running it dry forces a slower 1.67 s reload.
+- **KKC:** very fast-firing (9.1 shots/s), 30-round magazine, quick 1.0 s reload.
+- **MSG:** huge close-range damage and knockback, 6 shells. Running it dry forces a slower 1.67 s reload.
 - **Sticky Launcher:** charges land where you aim and stick to bugs. Detonate them with right-click. A charge stuck to a live bug hits 50% harder. 4.0 m blast radius, 30 reserve charges.
 - **Cinder Thrower:** short-range flamethrower that sets bugs on fire. 30-round tank.
 - **Service Pistol:** dependable sidearm with the same damage at any range and a fast reload.
 - **Courier Pistol:** faster-firing sidearm that hits harder up close but loses damage at long range.
 - **Ion Blade:** melee sword, no ammo needed.
 - **Blast Grenade:** thrown explosive.
-- **Assault Rifle (Soldier):** steady full-auto rifle, 30-round magazine, long reach.
-- **Scatter Blaster (Scout):** close-range shotgun that sprays a wide fan of pellets, 8 shells.
+- **ARS-1 (Soldier):** steady full-auto rifle, 30-round magazine, long reach.
+- **SBS-2 (Scout):** close-range shotgun that sprays a wide fan of pellets, 8 shells.
 - **LP3 (Scout sidearm):** energy pistol that fires crimson lasers. 8 shots, then it recharges, so it never runs out.
 - **Katana (Soldier melee):** fast blade. Every 3rd swing is a heavy overhead cut that hits 40% harder.
 - **Molotov (Exterminator throwable):** bursts into flame where it lands, and the fire spreads outward. Bugs that walk through it catch fire.
 - **Little Beppy (Demolitionist sidearm):** throw it down and it becomes a small auto-turret that shoots the nearest bug. Up to 2 out at once. While it's in your hands, the ammo counter shows each turret's own ammo.
-- **Log&Launch (Demolitionist primary):** fires explosive logs that blow up on impact, 9 per magazine.
+- **Log&Launcher (Demolitionist primary):** fires explosive logs that blow up on impact, 9 per magazine.
 - **Cryothrower (Exterminator primary):** short-range frost sprayer. Every 5th hit on a bug freezes it solid.
 - **Cryo Bomb (Demolitionist and Exterminator throwable):** freezes every bug in a 2.5 m radius. The Demolitionist carries 3, everyone else 2.
 - **Zap Gun (Soldier and Exterminator sidearm):** elemental pistol whose shots can shock a bug and stun it. Hold right click to charge a big zap blast.
