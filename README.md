@@ -30,10 +30,10 @@ Camp is your hub between missions. Walk up to a tent and press **E** to open it.
 ### Classes
 | Class | Integrity | Speed | Grenades | Starting weapons |
 |---|---|---|---|---|
-| **Scout** | 100 | Fast (+25%) | 4 | Kestrel SMG, Courier Pistol, Ion Blade (also: Scatter Blaster, LP3) |
-| **Soldier** | 150 | Normal | 4 | Magnetic Shotgun, Courier Pistol, Ion Blade (also: Assault Rifle, Zap Gun, Katana) |
-| **Demolitionist** | 120 | Normal | 6 | Sticky Launcher, Service Pistol, Ion Blade (also: Log&Launch, Little Beppy, Cryo Bomb) |
-| **Exterminator** | 120 | Normal | 4 | Cinder Thrower, Service Pistol, Ion Blade (also: Cryothrower, Zap Gun, Molotov, Cryo Bomb) |
+| **Scout** | 100 | Fast (+25%) | 4 | KKC, Courier Pistol, Ion Blade |
+| **Soldier** | 150 | Normal | 4 | MSG, Courier Pistol, Ion Blade |
+| **Demolitionist** | 120 | Normal | 6 | Sticky Launcher, Service Pistol, Ion Blade |
+| **Exterminator** | 120 | Normal | 4 | Cinder Thrower, Service Pistol, Ion Blade |
 
 The **Scout** has a bug radar: every bug shows up as a red dot on its minimap, even without a facility map.
 
