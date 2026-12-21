@@ -1,4 +1,4 @@
-# Xenowarfare BETA version 0.4
+# Xenowarfare BETA version 0.4.1.1
 
 A top-down co-op shooter about a squad of armoured troopers holding the line against waves of Grophemites, an alien bug swarm that has overrun the Annex 06 research facility. Play solo with AI squadmates or team up online with up to 3 friends.
 
@@ -15,7 +15,8 @@ Camp is your hub between missions. Walk up to a tent and press **E** to open it.
 
 - **Weapons tent (Armory):** three tabs.
   - **Armory tab:** browse the weapons you own (primaries, secondaries, melee and throwables) with a 3D preview, full stats and coloured dots showing which classes can use it. **Class only** hides weapons your current class can't carry. Upgrade weapons with credits (each level adds +5% of the base damage, up to level 15 for +75%), equip them, and use **Compare weapon** to see two weapons' stats side by side. Hold **Ctrl** to see base (level 0) stats.
-  - **Weapon Shop tab:** you start with the stock weapons. Everything else is bought here with credits, then shows up in the Armory and the loadout pickers.
+  - **Weapon Shop tab:** you start with the stock weapons. Everything else is bought here with credits, then shows up in the Armory and the loadout pickers. Use the search bar to filter by tag (for example "elemental", "rifle" or "scout").
+  - Each weapon shows tags such as PRIMARY, STANDARD or RIFLE. Click a section header (Primaries, Secondaries...) to fold it away.
   - **Loadout tab:** see your current class's primary, secondary, melee, grenade and equipped perks. Save up to **10 named loadouts per class**, then equip, rename or clear them any time.
 - **Barracks (Class Select):** full screen, with a big picture card for each class showing its armour, role, stats and weapons. Pick your class and its primary and secondary here.
 - **Lab (Suit Perks):** a full-screen perk grid. Click a perk to see its details, buy levels and equip it. Your 4 equipped perks show as icons along the bottom of the screen; click a slot to select it and click again to unequip.
@@ -28,9 +29,9 @@ Camp is your hub between missions. Walk up to a tent and press **E** to open it.
 | Class | Integrity | Speed | Grenades | Starting weapons |
 |---|---|---|---|---|
 | **Scout** | 100 | Fast (+25%) | 4 | Kestrel SMG, Courier Pistol, Ion Blade (also: Scatter Blaster, LP3) |
-| **Soldier** | 150 | Normal | 4 | Magnetic Shotgun, Courier Pistol, Ion Blade (also: Assault Rifle, Katana) |
+| **Soldier** | 150 | Normal | 4 | Magnetic Shotgun, Courier Pistol, Ion Blade (also: Assault Rifle, Zap Gun, Katana) |
 | **Demolitionist** | 120 | Normal | 6 | Sticky Launcher, Service Pistol, Ion Blade (also: Log&Launch, Little Beppy, Cryo Bomb) |
-| **Exterminator** | 120 | Normal | 4 | Cinder Thrower, Service Pistol, Ion Blade (also: Cryothrower, Molotov, Cryo Bomb) |
+| **Exterminator** | 120 | Normal | 4 | Cinder Thrower, Service Pistol, Ion Blade (also: Cryothrower, Zap Gun, Molotov, Cryo Bomb) |
 
 The **Scout** has a bug radar: every bug shows up as a red dot on its minimap, even without a facility map.
 
@@ -54,6 +55,7 @@ Each class has its own armour design: the Scout runs light with slim shoulders a
 - **Log&Launch (Demolitionist primary):** fires explosive logs that blow up on impact, 9 per magazine.
 - **Cryothrower (Exterminator primary):** short-range frost sprayer. Every 5th hit on a bug freezes it solid.
 - **Cryo Bomb (Demolitionist and Exterminator throwable):** freezes every bug in a 2.5 m radius. The Demolitionist carries 3, everyone else 2.
+- **Zap Gun (Soldier and Exterminator sidearm):** elemental pistol whose shots can shock a bug and stun it. Hold right click to charge a big zap blast.
 
 Weapons level up to **15**. Only damage grows with level (+5% of base damage per level, +75% at level 15); range, fire rate, magazine and reload stay the same at every level. Damage numbers in the changelog are at max level.
 
@@ -123,7 +125,7 @@ Volume, fullscreen and field of view (70 to 150%) from the main menu or the paus
 | Move | **W A S D** or **Arrow keys** |
 | Aim | **Mouse** |
 | Fire / attack | **Left mouse button** |
-| Detonate sticky charges | **Right mouse button** |
+| Detonate sticky charges / charge the Zap Gun (hold) | **Right mouse button** |
 | Sprint | **Shift** (uses stamina) |
 | Reload | **R** |
 | Throw grenade | **G** |
@@ -154,6 +156,31 @@ Volume, fullscreen and field of view (70 to 150%) from the main menu or the paus
 ---
 
 ## Changelog
+
+### BETA 0.4.1.1 (December 2026)
+**Weapon Changes**
+- Decided to rename a bunch of weapons and make the buy price for the new weapons 75-95% cheaper.
+
+### BETA 0.4.1 (December 2026)
+
+**Fresh start**
+- Everyone begins from scratch in 0.4.1. Credits, weapon levels, bought weapons, perks, armour colour and saved loadouts are reset. Settings (volume, fullscreen, field of view) are kept.
+- Progress now saves to `xeno_profile_2.cfg` and `xeno_loadouts_2.cfg`. The old save files are left on disk but are no longer read.
+
+**New weapon: Zap Gun** (Soldier and Exterminator secondary, Elemental, 700 credits in the Weapon Shop, with its own sounds)
+- 15 damage up close and at range, 4.4 shots/s, 8-round magazine, 48 spare, 1.2 s reload, 10 m range.
+- Each hit has a 15% chance to shock the bug and stun it for 1 second (half as long on the Grophnaut).
+- Charge shot: hold right click to fill the charge meter (shown on the ammo line). When it's full, it fires a giant zap blast that uses 4 rounds: 80 base damage (140 at level 15) to every bug within 2 m of where it lands, up to 9 m away. Every bug it hits is shocked.
+
+**Weaponry UI**
+- Weapons now show tags (PRIMARY, STANDARD, RIFLE, ELEMENTAL, FREEZE...) instead of one line split by slashes.
+- Weapon sections (Primaries, Secondaries, Melee, Throwables) can be collapsed by clicking their header.
+- New tag search bar in the Weapon Shop.
+
+**Debug console (for testing)**
+- Only in the editor and in exports made with "Export With Debug". Normal player builds don't have it.
+- Press **F1** to open or close it (**Esc** also closes it). It pauses solo games but not online ones.
+- Commands: `/Help`, `/GiveCredits [amount]` (1,000 by default), `/GodMode` (solo or host only), `/ResetSave` (type it twice; returns to the main menu).
 
 ### BETA 0.4 (December 2026)
 Jungle update.
