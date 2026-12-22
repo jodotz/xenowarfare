@@ -1,12 +1,27 @@
 <p align="center">
   <img src="XenoWarfare.ico" width="128" alt="Xenowarfare icon">
-</p># Xenowarfare BETA version 0.4.1.1
+</p>
+
+# Xenowarfare BETA version 0.5
 
 A top-down co-op shooter about a squad of armoured troopers holding the line against waves of Grophemites, an alien bug swarm that has overrun the Annex 06 research facility. Play solo with AI squadmates or team up online with up to 3 friends.
 
 Made with Redot 26.1 (C# / .NET 8). Runs on Windows and Linux.
 
 > This is a **beta**. Expect bugs, placeholder models and balance changes. Saves may be reset between versions.
+
+## Screenshots
+
+| | |
+|---|---|
+| ![Base camp](screenshot-camp.jpg) | ![A Grophnaut boss arrives on round 10](screenshot-grophnaut.jpg) |
+| **Base camp** between missions | A **Grophnaut** boss crashes round 10 |
+| ![Torching bugs in the Bug Jungle](screenshot-bug-jungle.jpg) | ![Fighting at the canyon checkpoint](screenshot-outpost.jpg) |
+| Torching camo bugs in the **Bug Jungle** | Fighting at the canyon checkpoint of the **Abandoned Outpost** |
+| ![Class Select](screenshot-class-select.jpg) | ![Suit Perks](screenshot-suit-perks.jpg) |
+| **Class Select**: four classes, four armour designs | **Suit Perks**: rarities and four equip slots |
+| ![Weapon Armory](screenshot-armory.jpg) | ![Round Select](screenshot-round-select.jpg) |
+| **Weapon Armory** with stats and upgrades | **Round Select** with live round previews |
 
 ---
 
@@ -35,7 +50,7 @@ Camp is your hub between missions. Walk up to a tent and press **E** to open it.
 | **Demolitionist** | 120 | Normal | 6 | Sticky Launcher, Service Pistol, Ion Blade |
 | **Exterminator** | 120 | Normal | 4 | Cinder Thrower, Service Pistol, Ion Blade |
 
-The **Scout** has a bug radar: every bug shows up as a red dot on its minimap, even without a facility map.
+The **Scout** has a bug radar: once it has the facility map, every bug shows up on its minimap as a red dot.
 
 Each class has its own armour design: the Scout runs light with slim shoulders and a scarf, the Soldier wears heavy layered plating, the Demolitionist has a blast collar, face shield and grenade bandolier, and the Exterminator carries twin fuel tanks and a respirator. Each class remembers its own perks and weapon picks. Every class starts with the Ion Blade and Blast Grenades. Each loadout has four slots (primary, secondary, melee and throwable), and you can swap any of them in the Class tent or the Armory's Loadout tab. Saved loadouts remember all four.
 
@@ -57,12 +72,14 @@ Each class has its own armour design: the Scout runs light with slim shoulders a
 - **Log&Launcher (Demolitionist primary):** fires explosive logs that blow up on impact, 9 per magazine.
 - **Cryothrower (Exterminator primary):** short-range frost stream. Each hit slows a bug down, every 5th hit freezes it solid, and keeping the stream on a frozen bug keeps it frozen (not the Grophnaut).
 - **Cryo Bomb (Demolitionist and Exterminator throwable):** freezes every bug in a 2.5 m radius. The Demolitionist carries 3, everyone else 2.
-- **Zap Gun (Soldier and Exterminator sidearm):** elemental pistol whose shots can shock a bug and stun it. Hold right click to charge a big zap blast.
+- **Zap Gun (Soldier and Exterminator sidearm):** elemental pistol whose shots can shock a bug and stun it for 1.5 seconds. Hold right click to charge a big zap blast.
 - **X-Bow (Scout primary):** one explosive bolt at a time. Right click fires a healing bolt at the ally nearest your cursor: it fully heals them, or revives them if they're down. 5 healing bolts per run.
-- **ShockBomb (Scout throwable):** no blast. It shocks the bug nearest where it lands, then the shock chains to every bug within 2 m of a bug it already hit.
+- **ShockBomb (Scout throwable):** no blast. It shocks the bug nearest where it lands, then a visible lightning arc jumps from bug to bug, chaining to every bug within 2.5 m of one it already hit. Every bug it reaches is stunned for 1.5 seconds.
 - **Aegis & Shield (Soldier and Demolitionist melee):** a longer Ion Blade. Hold right click to raise a digital shield that blocks 75% of ranged damage (acid and plasma). You can't swing while it's up.
+- **CP-4a (every class, sidearm):** full-auto pistol. 15 shots that empty fast at 7.9 shots/s, with a quick 0.71 s reload.
+- **Stick-Nade (every class, throwable):** a stick grenade that sticks to the bug it hits (or the ground), then blows up 2.5 seconds after the throw. The bug it's stuck to takes 50% extra damage.
 
-Weapons with a right-click action carry the **Special** tag in the Armory and Weapon Shop.
+Weapons with a right-click action carry the **Special** tag in the Armory and Weapon Shop. Fast-firing magazine guns (KKC, ARS - 1, CP-4a) carry **Full Auto**, and the Stick-Nade carries **Sticky**.
 
 Weapons level up to **15**. Only damage grows with level (+5% of base damage per level, +75% at level 15); range, fire rate, magazine and reload stay the same at every level. Damage numbers in the changelog are at max level.
 
@@ -78,20 +95,20 @@ Perks come in three rarities: **Common, Rare and Epic**, shown by the colour of 
 | Primary Ammo Pack | Common | +20% primary reserve ammo |
 | Secondary Ammo Pack | Common | +20% secondary reserve ammo |
 | Primary Extended Mag | Common | +15% primary magazine size |
-| Secondary Extended Mag | Common | +15% secondary magazine size |
+| Secondary Extended Mag | Common | +15% secondary magazine size, and +15% ammo for each Little Beppy turret you deploy |
 | Last Stand | Common | At 25% integrity or lower: +10% damage and move speed |
 | Gunslinger | Common | +20% damage with Standard primaries and secondaries |
 | Pistol Mastery | Common | +25% damage with pistols (stacks with Gunslinger) |
 | Explosive | Rare | +20% damage with every weapon tagged Explosive (3 levels, 90 credits to start) |
-| Beast Tamer | Epic | Hold **E** next to a Grophemite or Grophemite Spitter to turn it against its own kind. Its kind ignores it until it attacks, then one bug at a time fights back. 1 minute recharge. One level, 150 credits. **Unlock:** kill 100 Grophemites |
+| Beast Tamer | Epic | Press **E** next to a Grophemite or Grophemite Spitter to instantly turn it against its own kind, with +20% health and damage. Its kind ignores it until it attacks, then one bug at a time fights back. Tamed bugs stay with you between rounds until they're killed. 1 minute recharge, shown as an icon next to your name. One level, 150 credits. **Unlock:** kill 100 Grophemites |
 
 ### The Mission
 - Two maps, picked with the camp helicopter:
-  - **Abandoned Outpost:** the overrun Annex 06 research facility.
-  - **Bug Jungle:** six clearings linked by muddy trails through thick jungle, with ruins, a crashed lander and a hive mound. The canopy fades out around your trooper so you never lose sight of the squad. Watch out for **stab plants**, thorny plants that rear back and stab anyone who gets too close. A red ring warns you just before they strike. The map has its own music.
+  - **Abandoned Outpost:** the overrun Annex 06 research facility, set in a desert canyon. The yard outside has eight areas joined by roads (Landing Pad, Checkpoint, Container Yard, Fuel Depot, Motor Pool, Crew Camp, Relay Station and Solar Field), and the 12 facility rooms each have corridors, side rooms and a landmark in the middle.
+  - **Bug Jungle:** twelve clearings linked by muddy trails, two rivers with log bridges, ponds, temple ruins, a crashed lander, a hive mound, a waterfall and a colossal root cathedral. Nobody can wade through water, but shots and spit fly right over it. The canopy fades out around your trooper so you never lose sight of the squad. Watch out for **stab plants** on trail bends, by bridges and in dead ends: thorny plants that rear back and stab anyone who gets too close. A red ring warns you just before they strike. The map has its own music.
 - Survive endless rounds of Grophemites. Each round brings more bugs, with a short break between rounds.
 - **Bug samples** drop from kills. Pool them as a squad to open **security gates** and push deeper into the facility, or spend your own to call in resupply.
-- Pick up a **facility map** to fill in your minimap. Scouts always see bugs on theirs as red dots.
+- Pick up a **facility map** to fill in your minimap. Once a Scout has the facility map, it also shows every bug as a red dot.
 - A small **regroup arrow** around your trooper points to the nearest squadmate, with their name and distance, whenever you're split up (every class gets it).
 - When the squad goes down, your carried samples cash in as **credits** (10 credits per sample) for upgrades and perks back at camp.
 - Downed teammates lie on the floor and spectate. They get back up at the end of the round if anyone is still standing.
@@ -116,11 +133,16 @@ Rare drops from bugs (and every Grophnaut):
 Press **4** to spend 50 of **your own** samples on a supply drop (you need to be carrying at least 50). It lands at your cursor after 8 seconds (stand clear, the landing hurts!). Walk up and press **E** for full ammo, grenades and health, once per player.
 
 ### Multiplayer (co-op, up to 4 players)
-- **Steam (recommended):** with Steam running, host from the main menu. Use **Invite Steam friends** in camp to send invites, or share the lobby code. Friends accept the in-game invite or paste the code into Join. Your friend needs Xenowarfare open to accept an invite.
+- **Steam (recommended):** with Steam running, press **Host Camp** on the Multiplayer page. Choose **Anyone can join** or **Passcode needed** and set your own passcode (upper and lower case don't matter).
+- **Lobbies:** the Multiplayer page lists hosted squads with their map and player count. Click one to join (you'll be asked for the passcode if it has one). Full squads, squads already in a match and squads on a different version are shown but can't be joined.
+- **Join by Code** and Steam invites still work. Use **Invite Steam friends** in camp; friends you invite skip the passcode. Your friend needs Xenowarfare open to accept an invite.
 - **Direct / relay:** without Steam you can join by IP address or a 5-letter relay code.
 - AI bots fill any empty seats. Everyone must run the same version of the game.
 - Friends can join while you're in camp, not mid-mission.
 - The host picks the map at the camp helicopter, and guests' camps and missions follow.
+
+### Credits
+The main menu (Play, Settings, Credits, Exit) has a **Credits** screen. Xenowarfare is made by Jodotz (idea, design, direction and prompts) with Claude, Anthropic's AI (code, art, music and sound): the game is built by prompting an AI, and the credits say so openly. It also lists the tools the game is built with and their licenses.
 
 ### Settings
 Volume, fullscreen and field of view (70 to 150%) from the main menu or the pause menu.
@@ -141,7 +163,7 @@ Volume, fullscreen and field of view (70 to 150%) from the main menu or the paus
 | Switch weapon | **1 / 2 / 3** or **Mouse wheel** |
 | Call resupply drop | **4** |
 | Interact (tents, buggy, gates, crates) | **E** |
-| Squad scoreboard (round, samples, each trooper's kills, assists and health) | **Tab** (hold) |
+| Squad scoreboard (round, samples, each trooper's kills, assists, accuracy, downs, revives and health) | **Tab** (hold) |
 | Pause menu | **Esc** |
 | Return to camp after the mission ends | **Enter** |
 | Cycle spectated teammate (while down) | **Left mouse button** |
@@ -159,37 +181,74 @@ Volume, fullscreen and field of view (70 to 150%) from the main menu or the paus
 - Shoot Kamikazimites before they get close. Blowing up on their own gives you nothing.
 - Save samples for gates and resupply, but remember that anything you carry when the squad falls becomes credits.
 - Egg sacs grow in rooms nobody is in, from round 4. Clear them before they hatch.
-- In Bug Jungle, stay out of the stab plants' red rings and shoot LiteFlies while their stinger is glowing. A frozen LiteFly drops out of the air and shatters.
+- In Bug Jungle, stab plants hide on trail bends and by bridges, so don't cut corners when you run. Stay out of their red rings and shoot LiteFlies while their stinger is glowing. A frozen LiteFly drops out of the air and shatters.
 - Lost your squad? Follow the regroup arrow.
 
 ---
 
 ## Changelog
 
-### BETA 0.4.2 (December 2026)
+### BETA 0.5 (December 2026)
+Everything planned for 0.4.2 ships as part of 0.5. Everyone in a squad needs 0.5 to play together.
 
-**Weapon balance**
-- Little Beppy (rework): fire rate 6.2/s -> 6/s, damage 13 -> 14, range 10.5 m -> 10 m. Bugs now actually target Little Beppy the same way they target players: they chase it, bite it, spit at it and blow up next to it.
-- Cryothrower (buff): damage 3 -> 7, reserve 120 -> 160. Holding fire is now one continuous stream. Each hit slows a bug down before it freezes (up to about half speed), and keeping the stream on a frozen bug holds it frozen.
-- Service Pistol (rework): damage 25 -> 26, long-range damage 25 -> 24 (past 7 m), reserve 48 -> 72.
-- Log&Launcher (buff): fire rate 2.7/s -> 2.9/s, reload 1.31 s -> 1.29 s, reserve 27 -> 36.
-- KKC (buff): reserve 96 -> 120.
-- Cinder Thrower (buff): reserve 100 -> 120.
-- SBS-1 (buff): reserve 40 -> 48.
-- Molotov (buff): damage 65 -> 71, fire spread 4 m -> 5 m.
-- Zap Gun (buff): damage 18 -> 20.
-- New **Special** tag for every weapon with a right-click action: Sticky Launcher, Zap Gun, X-Bow and Aegis & Shield.
+**Multiplayer: lobby browser**
+- New lobby list on the Multiplayer page: see hosted squads with their map and player count, and join with one click. Needs Steam running.
+- Hosts choose "Anyone can join" or "Passcode needed" and set their own passcode. Upper and lower case don't matter.
+- Join by Code, Steam invites and Join Game still work. Friends you invite from inside the game skip the passcode.
+- Squads that are full, in a match, or on a different version are listed but can't be joined.
+
+**Abandoned Outpost rework**
+- The yard outside is now a finished canyon with eight areas joined by roads: Landing Pad, Checkpoint, Container Yard, Fuel Depot, Motor Pool, Crew Camp, Relay Station and Solar Field.
+- All 12 facility rooms are rebuilt with corridors, side rooms and a landmark in the middle, instead of one big open floor. Some corridors are blocked off, so the way round matters.
+- Removed the text painted on the floors. Each room's corridor lines and door lights use its own colour instead.
+- Bug spawn points and facility maps moved to suit the new layout, and most rooms' egg sacs now grow in side rooms. The minimap and Round Select previews show the new map.
+
+**Bug Jungle rebuild**
+- Bug Jungle is about twice as big. It now has 12 named clearings joined by trails: Landing Zone, Fern Gully, Riverbank, Temple Ruins, Mangrove Pools, Orchid Terrace, Hive Mound, Crashed Lander, Canopy Falls, Sunken Shrine, Spore Hollow and Root Cathedral.
+- Two rivers wind through the jungle: the Bluewater runs from the Canopy Falls waterfall past the Crashed Lander and through Riverbank, and the Mirelight runs through Mangrove Pools into Fern Gully. Trails cross them on log bridges. There are ponds in several clearings.
+- Nobody can walk through water, but bullets, grenades, spit and plasma fly right over it. Spitters across a river can still hit you.
+- Two trails are blocked part way, by a fallen tree and a rockslide. They're dead ends, so don't flee down them.
+- Stab plants are no longer only in two corners. There are 22 of them, on the inside of trail bends, beside bridge ends and in the dead ends, where a trooper running from bugs tends to cut a corner.
+- Round Select previews cover all 12 clearings, and the round 4 briefing warns about the new plant spots.
 
 **New weapons**
-- **ShockBomb** (Scout throwable, Elemental, 100 credits): 69 damage. It has no blast radius. Instead it hits the bug nearest where it lands, then chains to every bug within 2.0 m of a bug it already hit. Every bug it hits or chains to is shocked for 1 second.
+- **CP-4a** (every class, Pistol, Standard, Full Auto, 150 credits in the Weapon Shop): 15 damage up close, 12 at long range (drop-off starts at 7 m), 11 m range, 7.9 shots/s, 15-round magazine, 90 reserve, 0.71 s reload. It has a finished 3D model: slide with compensator, sights and rail, tan grip panels, an orange fire selector and an extended magazine.
+- **Stick-Nade** (every class, throwable, Explosive, 150 credits in the Weapon Shop): a stick grenade that sticks to the bug it hits (or the ground) for 6 damage on contact, then explodes 2.5 s after the throw for 80 damage in a 2.5 m radius. The bug it's stuck to takes +50% (120). The Armory shows its stick damage, stuck-target bonus and fuse.
+- New **Full Auto** tag (KKC, ARS - 1, CP-4a) and **Sticky** tag (Stick-Nade) in the Armory.
+- **ShockBomb** (Scout throwable, Elemental, 100 credits): 69 damage. It has no blast and no explosion effect, so the chain is the focus: it hits the bug nearest where it lands, then a visible lightning arc hops from bug to bug in order, with its own zap sound, reaching every bug within 2.5 m of one it already hit. Every bug it hits or chains to is shocked for 1.5 seconds.
 - **X-Bow** (Scout primary, Standard, 120 credits): 51 damage on a direct hit, then the bolt explodes for 79 damage in a 1.6 m radius. 1-bolt magazine, 11 spare bolts. Right click fires one of 5 healing bolts at the ally nearest your cursor (up to 16 m): it fully heals them, or revives them on the spot if they're down. Only the explosion gets the Explosive perk bonus.
 - **Aegis & Shield** (Soldier and Demolitionist melee, 150 credits): an upgraded Ion Blade, longer than before, with a digital shield. 60 base damage, 3.6 m reach, 1.85 swings/s. Hold right click to raise the shield, which blocks 75% of ranged attacks (Spitter acid and LiteFly plasma).
 
-**Perks**
+**Weapon balance**
+- Shock stun time raised from 1 s to 1.5 s for all shock weapons: the Zap Gun, its charge shot and the ShockBomb chain (the Grophnaut still takes half). The Armory now shows a "Shock stun" row.
+- Little Beppy (rework): fire rate 6.2/s → 6/s, damage 13 → 14, range 10.5 m → 10 m, turret health 80 → 75. Bugs now actually target Little Beppy the same way they target players: they chase it, bite it, spit at it and blow up next to it.
+- Cryothrower (buff): damage 3 → 7, reserve 120 → 160. Holding fire is now one continuous stream. Each hit slows a bug down before it freezes (up to about half speed), and keeping the stream on a frozen bug holds it frozen.
+- Service Pistol (rework): damage 25 → 26, long-range damage 25 → 24 (past 7 m), reserve 48 → 72.
+- Log&Launcher (buff): fire rate 2.7/s → 2.9/s, reload 1.31 s → 1.29 s, reserve 27 → 36.
+- KKC (buff): reserve 96 → 120.
+- Cinder Thrower (buff): reserve 100 → 120.
+- SBS-1 (buff): reserve 40 → 48.
+- Molotov (buff): damage 65 → 71, fire spread 4 m → 5 m.
+- Zap Gun (buff): damage 18 → 20.
+- New **Special** tag for every weapon with a right-click action: Sticky Launcher, Zap Gun, X-Bow and Aegis & Shield.
+
+**Squad and scoreboard**
+- Fix: Scouts no longer see the minimap from the start. Like every class, they need to pick up a facility map first. Once they have it, the Scout still sees every bug on it as a red dot.
+- Tab scoreboard: new Accuracy, Downs and Revives columns for each trooper, plus squad totals. Accuracy is the share of gun shots that hit a bug (melee, grenades, turrets and sticky charges don't count). Downs is how many times you went down. Revives counts downed squadmates you brought back with the X-Bow's healing bolt.
+
+**Credits**
+- New Credits button on the main menu. It credits Jodotz (idea, design, direction and prompts) and Claude, Anthropic's AI (code, art, music and sound), and says openly that the game was made by prompting an AI.
+- Credits also lists what the game is built with (Redot Engine, .NET, Steamworks.NET, Steamworks) and has a Licenses button with the full license notices.
+
+**Perk balance**
+- Secondary Extended Mag (buff): now also gives +15% ammo to each Little Beppy turret you deploy.
+
+**New perks and rarities**
 - Perk rarities are now Common, Rare and Epic (Uncommon and Legendary are gone). Only Epic perks have unlock conditions.
 - Your total Grophemite kills are now saved, banked at the end of each run. The Suit Perks tent shows your progress on locked perks.
 - New perk: **Explosive** (Rare). Explosive weapons of any kind do 20% more damage per level. 3 levels, starting at 90 credits.
-- New perk: **Beast Tamer** (Epic). Hold E for a second next to a Grophemite or Grophemite Spitter and it fights its own kind for you. It stays hidden from its kind until it attacks, then the bug it hit fights back, one at a time. Your weapons can't hurt it, its kills count as yours, and it digs back into the ground when the round is cleared. Recharges in 1 minute. One level, 150 credits. Unlocks after 100 Grophemite kills.
+- New perk: **Beast Tamer** (Epic). Press E next to a Grophemite or Grophemite Spitter and it instantly turns on its own kind for you, with 20% more health and 20% more damage. It stays hidden from its kind until it attacks, then the bug it hit fights back, one at a time. Your weapons can't hurt it, its kills count as yours, and it stays with you between rounds, following you until it's killed. Recharges in 1 minute: the recharge shows as an icon next to your name in the squad panel (dim with a countdown while recharging, lit when ready), and a green ring shows when a bug you can tame is close enough to press E. One level, 150 credits. Unlocks after 100 Grophemite kills.
+- Fixed tamed bugs sometimes standing still: they now hunt the closest bug they can actually walk to (around walls and gates), switch targets if they get stuck, and follow the nearest trooper if their tamer leaves.
 - Perks can now have different numbers of levels and starting prices.
 
 **Animations**
@@ -197,7 +256,7 @@ Volume, fullscreen and field of view (70 to 150%) from the main menu or the paus
 - Going down now knocks your trooper onto their back, weapon beside them. They stay on the floor until they are revived, then get back up.
 - Getting up takes 0.75 seconds. You can't move or shoot during it, and bugs can't hurt you.
 - Downed bots now lie where they fell instead of vanishing, and get up from that spot.
-- Co-op players see all of these on each other and on bots. Everyone in the squad needs 0.4.2.
+- Co-op players see all of these on each other and on bots.
 
 ### BETA 0.4.1.1 (December 2026)
 **Weapon Changes**
