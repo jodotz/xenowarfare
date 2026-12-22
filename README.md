@@ -55,16 +55,21 @@ Each class has its own armour design: the Scout runs light with slim shoulders a
 - **Molotov (Exterminator throwable):** bursts into flame where it lands, and the fire spreads outward. Bugs that walk through it catch fire.
 - **Little Beppy (Demolitionist sidearm):** throw it down and it becomes a small auto-turret that shoots the nearest bug. Up to 2 out at once. While it's in your hands, the ammo counter shows each turret's own ammo.
 - **Log&Launcher (Demolitionist primary):** fires explosive logs that blow up on impact, 9 per magazine.
-- **Cryothrower (Exterminator primary):** short-range frost sprayer. Every 5th hit on a bug freezes it solid.
+- **Cryothrower (Exterminator primary):** short-range frost stream. Each hit slows a bug down, every 5th hit freezes it solid, and keeping the stream on a frozen bug keeps it frozen (not the Grophnaut).
 - **Cryo Bomb (Demolitionist and Exterminator throwable):** freezes every bug in a 2.5 m radius. The Demolitionist carries 3, everyone else 2.
 - **Zap Gun (Soldier and Exterminator sidearm):** elemental pistol whose shots can shock a bug and stun it. Hold right click to charge a big zap blast.
+- **X-Bow (Scout primary):** one explosive bolt at a time. Right click fires a healing bolt at the ally nearest your cursor: it fully heals them, or revives them if they're down. 5 healing bolts per run.
+- **ShockBomb (Scout throwable):** no blast. It shocks the bug nearest where it lands, then the shock chains to every bug within 2 m of a bug it already hit.
+- **Aegis & Shield (Soldier and Demolitionist melee):** a longer Ion Blade. Hold right click to raise a digital shield that blocks 75% of ranged damage (acid and plasma). You can't swing while it's up.
+
+Weapons with a right-click action carry the **Special** tag in the Armory and Weapon Shop.
 
 Weapons level up to **15**. Only damage grows with level (+5% of base damage per level, +75% at level 15); range, fire rate, magazine and reload stay the same at every level. Damage numbers in the changelog are at max level.
 
 ### Suit Perks
-Equip up to **4** perks at a time. Each perk has 5 levels bought with credits.
+Equip up to **4** perks at a time. Perks are bought and upgraded with credits; most have 5 levels.
 
-Perks come in five rarities: **Common, Uncommon, Rare, Epic and Legendary**, shown by the colour of the perk's border. Every perk in BETA 0.2 is Common; rarer perks are coming in future updates.
+Perks come in three rarities: **Common, Rare and Epic**, shown by the colour of the perk's border. Only Epic perks have an unlock condition. Your lifetime Grophemite kills are banked at the end of every run.
 
 | Perk | Rarity | Per level |
 |---|---|---|
@@ -77,6 +82,8 @@ Perks come in five rarities: **Common, Uncommon, Rare, Epic and Legendary**, sho
 | Last Stand | Common | At 25% integrity or lower: +10% damage and move speed |
 | Gunslinger | Common | +20% damage with Standard primaries and secondaries |
 | Pistol Mastery | Common | +25% damage with pistols (stacks with Gunslinger) |
+| Explosive | Rare | +20% damage with every weapon tagged Explosive (3 levels, 90 credits to start) |
+| Beast Tamer | Epic | Hold **E** next to a Grophemite or Grophemite Spitter to turn it against its own kind. Its kind ignores it until it attacks, then one bug at a time fights back. 1 minute recharge. One level, 150 credits. **Unlock:** kill 100 Grophemites |
 
 ### The Mission
 - Two maps, picked with the camp helicopter:
@@ -87,7 +94,7 @@ Perks come in five rarities: **Common, Uncommon, Rare, Epic and Legendary**, sho
 - Pick up a **facility map** to fill in your minimap. Scouts always see bugs on theirs as red dots.
 - A small **regroup arrow** around your trooper points to the nearest squadmate, with their name and distance, whenever you're split up (every class gets it).
 - When the squad goes down, your carried samples cash in as **credits** (10 credits per sample) for upgrades and perks back at camp.
-- Downed teammates spectate and are revived at the end of the round if anyone is still standing.
+- Downed teammates lie on the floor and spectate. They get back up at the end of the round if anyone is still standing.
 
 ### Enemies
 - **Grophemite:** the standard bug. Blue at the outpost; in Bug Jungle it wears forest camo in shades from leaf green to bark brown.
@@ -127,7 +134,7 @@ Volume, fullscreen and field of view (70 to 150%) from the main menu or the paus
 | Move | **W A S D** or **Arrow keys** |
 | Aim | **Mouse** |
 | Fire / attack | **Left mouse button** |
-| Detonate sticky charges / charge the Zap Gun (hold) | **Right mouse button** |
+| Special: detonate sticky charges, charge the Zap Gun (hold), X-Bow healing bolt, raise the Aegis shield (hold) | **Right mouse button** |
 | Sprint | **Shift** (uses stamina) |
 | Reload | **R** |
 | Throw grenade | **G** |
@@ -158,6 +165,39 @@ Volume, fullscreen and field of view (70 to 150%) from the main menu or the paus
 ---
 
 ## Changelog
+
+### BETA 0.4.2 (December 2026)
+
+**Weapon balance**
+- Little Beppy (rework): fire rate 6.2/s -> 6/s, damage 13 -> 14, range 10.5 m -> 10 m. Bugs now actually target Little Beppy the same way they target players: they chase it, bite it, spit at it and blow up next to it.
+- Cryothrower (buff): damage 3 -> 7, reserve 120 -> 160. Holding fire is now one continuous stream. Each hit slows a bug down before it freezes (up to about half speed), and keeping the stream on a frozen bug holds it frozen.
+- Service Pistol (rework): damage 25 -> 26, long-range damage 25 -> 24 (past 7 m), reserve 48 -> 72.
+- Log&Launcher (buff): fire rate 2.7/s -> 2.9/s, reload 1.31 s -> 1.29 s, reserve 27 -> 36.
+- KKC (buff): reserve 96 -> 120.
+- Cinder Thrower (buff): reserve 100 -> 120.
+- SBS-1 (buff): reserve 40 -> 48.
+- Molotov (buff): damage 65 -> 71, fire spread 4 m -> 5 m.
+- Zap Gun (buff): damage 18 -> 20.
+- New **Special** tag for every weapon with a right-click action: Sticky Launcher, Zap Gun, X-Bow and Aegis & Shield.
+
+**New weapons**
+- **ShockBomb** (Scout throwable, Elemental, 100 credits): 69 damage. It has no blast radius. Instead it hits the bug nearest where it lands, then chains to every bug within 2.0 m of a bug it already hit. Every bug it hits or chains to is shocked for 1 second.
+- **X-Bow** (Scout primary, Standard, 120 credits): 51 damage on a direct hit, then the bolt explodes for 79 damage in a 1.6 m radius. 1-bolt magazine, 11 spare bolts. Right click fires one of 5 healing bolts at the ally nearest your cursor (up to 16 m): it fully heals them, or revives them on the spot if they're down. Only the explosion gets the Explosive perk bonus.
+- **Aegis & Shield** (Soldier and Demolitionist melee, 150 credits): an upgraded Ion Blade, longer than before, with a digital shield. 60 base damage, 3.6 m reach, 1.85 swings/s. Hold right click to raise the shield, which blocks 75% of ranged attacks (Spitter acid and LiteFly plasma).
+
+**Perks**
+- Perk rarities are now Common, Rare and Epic (Uncommon and Legendary are gone). Only Epic perks have unlock conditions.
+- Your total Grophemite kills are now saved, banked at the end of each run. The Suit Perks tent shows your progress on locked perks.
+- New perk: **Explosive** (Rare). Explosive weapons of any kind do 20% more damage per level. 3 levels, starting at 90 credits.
+- New perk: **Beast Tamer** (Epic). Hold E for a second next to a Grophemite or Grophemite Spitter and it fights its own kind for you. It stays hidden from its kind until it attacks, then the bug it hit fights back, one at a time. Your weapons can't hurt it, its kills count as yours, and it digs back into the ground when the round is cleared. Recharges in 1 minute. One level, 150 credits. Unlocks after 100 Grophemite kills.
+- Perks can now have different numbers of levels and starting prices.
+
+**Animations**
+- Every primary and secondary now has a reload animation, except Little Beppy. Empty magazines, drums, tanks and cells come off the gun, drop to the floor and get replaced. The MSG is loaded shell by shell, then pumped. Each animation lasts exactly as long as that weapon's reload.
+- Going down now knocks your trooper onto their back, weapon beside them. They stay on the floor until they are revived, then get back up.
+- Getting up takes 0.75 seconds. You can't move or shoot during it, and bugs can't hurt you.
+- Downed bots now lie where they fell instead of vanishing, and get up from that spot.
+- Co-op players see all of these on each other and on bots. Everyone in the squad needs 0.4.2.
 
 ### BETA 0.4.1.1 (December 2026)
 **Weapon Changes**
