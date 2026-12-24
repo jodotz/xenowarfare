@@ -2,7 +2,7 @@
   <img src="XenoWarfare.ico" width="128" alt="Xenowarfare icon">
 </p>
 
-# Xenowarfare BETA version 0.5
+# Xenowarfare BETA version 0.5.1
 
 A top-down co-op shooter about a squad of armoured troopers holding the line against waves of Grophemites, an alien bug swarm that has overrun the Annex 06 research facility. Play solo with AI squadmates or team up online with up to 3 friends.
 
@@ -14,12 +14,16 @@ Made with Redot 26.1 (C# / .NET 8). Runs on Windows and Linux.
 
 | | |
 |---|---|
-| ![Base camp](screenshot-camp.jpg) | ![A Grophnaut boss arrives on round 10](screenshot-grophnaut.jpg) |
-| **Base camp** between missions | A **Grophnaut** boss crashes round 10 |
+| ![The tent yard at camp](screenshot-camp.jpg) | ![The helipad and Map Select computer](screenshot-helipad.jpg) |
+| The **tent yard**, one of camp's three areas | The **helipad**, where the Map Select computer is |
+| ![A Tiger Grophemite and a Shell Head](screenshot-new-bugs.jpg) | ![A PlunderBug dropping samples](screenshot-plunderbug.jpg) |
+| A **Tiger Grophemite** and a **Shell Head** close in | A **PlunderBug** spilling samples and a Super Sample |
 | ![Torching bugs in the Bug Jungle](screenshot-bug-jungle.jpg) | ![Fighting at the canyon checkpoint](screenshot-outpost.jpg) |
 | Torching camo bugs in the **Bug Jungle** | Fighting at the canyon checkpoint of the **Abandoned Outpost** |
+| ![A Grophnaut boss arrives on round 10](screenshot-grophnaut.jpg) | ![Trade Samples](screenshot-trade-samples.jpg) |
+| A **Grophnaut** boss crashes round 10 | **Trade Samples**: swap samples and Super Samples for credits |
 | ![Class Select](screenshot-class-select.jpg) | ![Suit Perks](screenshot-suit-perks.jpg) |
-| **Class Select**: four classes, four armour designs | **Suit Perks**: rarities and four equip slots |
+| **Class Select** showing the Guerilla Warrior skins | **Suit Perks**, now bought with samples |
 | ![Weapon Armory](screenshot-armory.jpg) | ![Round Select](screenshot-round-select.jpg) |
 | **Weapon Armory** with stats and upgrades | **Round Select** with live round previews |
 
@@ -28,17 +32,20 @@ Made with Redot 26.1 (C# / .NET 8). Runs on Windows and Linux.
 ## What you can do
 
 ### Base Camp
-Camp is your hub between missions. Walk up to a tent and press **E** to open it.
+Camp is your hub between missions. It's three fenced yards joined by wide paths with signposts: the **buggy yard** where you start, the **tent yard** with the Armory, Class Select and Suit Perks tents, and the **helipad** to the south. Walk up to a tent or computer and press **E** to open it.
+
+The camp card shows your three currencies: **credits** (cyan), **samples** and **Super Samples** (purple).
 
 - **Weapons tent (Armory):** three tabs.
   - **Armory tab:** browse the weapons you own (primaries, secondaries, melee and throwables) with a 3D preview, full stats and coloured dots showing which classes can use it. **Class only** hides weapons your current class can't carry. Upgrade weapons with credits (each level adds +5% of the base damage, up to level 15 for +75%), equip them, and use **Compare weapon** to see two weapons' stats side by side. Hold **Ctrl** to see base (level 0) stats.
   - **Weapon Shop tab:** you start with the stock weapons. Everything else is bought here with credits, then shows up in the Armory and the loadout pickers. Use the search bar to filter by tag (for example "elemental", "rifle" or "scout").
   - Each weapon shows tags such as PRIMARY, STANDARD or RIFLE. Click a section header (Primaries, Secondaries...) to fold it away.
   - **Loadout tab:** see your current class's primary, secondary, melee, grenade and equipped perks. Save up to **10 named loadouts per class**, then equip, rename or clear them any time.
-- **Barracks (Class Select):** full screen, with a big picture card for each class showing its armour, role, stats and weapons. Pick your class and its primary and secondary here.
+- **Barracks (Class Select):** full screen, with a big picture card for each class showing its armour, role, stats and weapons. Pick your class and its primary and secondary here. This is also where you unlock and wear class skins.
 - **Lab (Suit Perks):** a full-screen perk grid. Click a perk to see its details, buy levels and equip it. Your 4 equipped perks show as icons along the bottom of the screen; click a slot to select it and click again to unequip.
-- **Briefing tent (Round Select):** a full-screen grid of snapshots showing what each round looks like in game. Click a round (or use the arrow keys) to preview it in the big 3D view (drag to orbit, mouse wheel to zoom, double-click to reset) along with which bugs to expect. Previewing doesn't change anything: press **START ON ROUND**, hit **Enter** or double-click a round to lock it in as your starting round (1 to 20). The locked round is tagged **START** in the grid. The previews and intel match the map picked at the helicopter. The host also sets up AI squadmates and their difficulty.
-- **Helicopter:** walk up to the helicopter on the pad and press **E** to switch the next mission between **Abandoned Outpost** and **Bug Jungle**. The camp changes to match: picking Bug Jungle turns the base into a jungle clearing. In co-op the host picks and everyone follows.
+- **Round Select computer** (buggy yard): a full-screen grid of snapshots showing what each round looks like in game. Click a round (or use the arrow keys) to preview it in the big 3D view (drag to orbit, mouse wheel to zoom, double-click to reset) along with which bugs to expect. Previewing doesn't change anything: press **START ON ROUND**, hit **Enter** or double-click a round to lock it in as your starting round (1 to 20). The locked round is tagged **START** in the grid. The previews and intel match the map picked at the helipad. The host also sets up AI squadmates and their difficulty.
+- **Map Select computer** (helipad): press **E** to switch the next mission between **Abandoned Outpost** and **Bug Jungle**. The camp changes to match: picking Bug Jungle turns all three yards into jungle clearings. In co-op the host picks and everyone follows.
+- **TRADE SAMPLES:** the button under the camp card opens the exchange. Sell samples (10 credits each) or Super Samples (250 credits each), or buy either with credits at a 15% loss (10 samples cost 118 credits, 1 Super Sample costs 295).
 - **Deployment Buggy:** board the buggy to head out. In co-op the host drives and everyone else rides along.
 - Each tent has its own music.
 
@@ -52,7 +59,7 @@ Camp is your hub between missions. Walk up to a tent and press **E** to open it.
 
 The **Scout** has a bug radar: once it has the facility map, every bug shows up on its minimap as a red dot.
 
-Each class has its own armour design: the Scout runs light with slim shoulders and a scarf, the Soldier wears heavy layered plating, the Demolitionist has a blast collar, face shield and grenade bandolier, and the Exterminator carries twin fuel tanks and a respirator. Each class remembers its own perks and weapon picks. Every class starts with the Ion Blade and Blast Grenades. Each loadout has four slots (primary, secondary, melee and throwable), and you can swap any of them in the Class tent or the Armory's Loadout tab. Saved loadouts remember all four.
+Each class has its own armour design: the Scout runs light with slim shoulders and a scarf, the Soldier wears heavy layered plating, the Demolitionist has a blast collar, face shield and grenade bandolier, and the Exterminator carries twin fuel tanks and a respirator. Each class can also unlock a **Guerilla Warrior** skin for 4 Super Samples: camouflage over the plates and home-made jungle gear (Scout: ghillie and boonie hat; Soldier: headband and crossed ammo belts; Demolitionist: dynamite vest and rockets; Exterminator: hood, skull mask and salvaged fuel). Each keeps a cloth in the class colour so you can still tell the classes apart. Each class remembers its own perks and weapon picks. Every class starts with the Ion Blade and Blast Grenades. Each loadout has four slots (primary, secondary, melee and throwable), and you can swap any of them in the Class tent or the Armory's Loadout tab. Saved loadouts remember all four.
 
 ### Weapons
 - **KKC:** very fast-firing (9.1 shots/s), 30-round magazine, quick 1.0 s reload.
@@ -84,9 +91,9 @@ Weapons with a right-click action carry the **Special** tag in the Armory and We
 Weapons level up to **15**. Only damage grows with level (+5% of base damage per level, +75% at level 15); range, fire rate, magazine and reload stay the same at every level. Damage numbers in the changelog are at max level.
 
 ### Suit Perks
-Equip up to **4** perks at a time. Perks are bought and upgraded with credits; most have 5 levels.
+Equip up to **4** perks at a time. Common and Rare perks are bought and upgraded with **samples**: most have 5 levels costing 6, 11, 15, 20 and 24 samples.
 
-Perks come in three rarities: **Common, Rare and Epic**, shown by the colour of the perk's border. Only Epic perks have an unlock condition. Your lifetime Grophemite kills are banked at the end of every run.
+Perks come in three rarities: **Common, Rare and Epic**, shown by the colour of the perk's border. Only Epic perks are locked: each one unlocks with **2 Super Samples**.
 
 | Perk | Rarity | Per level |
 |---|---|---|
@@ -99,18 +106,19 @@ Perks come in three rarities: **Common, Rare and Epic**, shown by the colour of 
 | Last Stand | Common | At 25% integrity or lower: +10% damage and move speed |
 | Gunslinger | Common | +20% damage with Standard primaries and secondaries |
 | Pistol Mastery | Common | +25% damage with pistols (stacks with Gunslinger) |
-| Explosive | Rare | +20% damage with every weapon tagged Explosive (3 levels, 90 credits to start) |
-| Beast Tamer | Epic | Press **E** next to a Grophemite or Grophemite Spitter to instantly turn it against its own kind, with +20% health and damage. Its kind ignores it until it attacks, then one bug at a time fights back. Tamed bugs stay with you between rounds until they're killed. 1 minute recharge, shown as an icon next to your name. One level, 150 credits. **Unlock:** kill 100 Grophemites |
+| Explosive | Rare | +20% damage with every weapon tagged Explosive (3 levels: 9, 14 and 18 samples) |
+| Beast Tamer | Epic | Press **E** next to a Grophemite, Spitter, Tiger Grophemite or Shell Head to instantly turn it against its own kind, with +20% health and damage. Its kind ignores it until it attacks, then one bug at a time fights back. Tamed bugs stay with you between rounds until they're killed. 1 minute recharge, shown as an icon next to your name. One level, 150 credits. **Unlock:** 2 Super Samples |
 
 ### The Mission
-- Two maps, picked with the camp helicopter:
+- Two maps, picked at the helipad computer:
   - **Abandoned Outpost:** the overrun Annex 06 research facility, set in a desert canyon. The yard outside has eight areas joined by roads (Landing Pad, Checkpoint, Container Yard, Fuel Depot, Motor Pool, Crew Camp, Relay Station and Solar Field), and the 12 facility rooms each have corridors, side rooms and a landmark in the middle.
   - **Bug Jungle:** twelve clearings linked by muddy trails, two rivers with log bridges, ponds, temple ruins, a crashed lander, a hive mound, a waterfall and a colossal root cathedral. Nobody can wade through water, but shots and spit fly right over it. The canopy fades out around your trooper so you never lose sight of the squad. Watch out for **stab plants** on trail bends, by bridges and in dead ends: thorny plants that rear back and stab anyone who gets too close. A red ring warns you just before they strike. The map has its own music.
 - Survive endless rounds of Grophemites. Each round brings more bugs, with a short break between rounds.
 - **Bug samples** drop from kills. Pool them as a squad to open **security gates** and push deeper into the facility, or spend your own to call in resupply.
 - Pick up a **facility map** to fill in your minimap. Once a Scout has the facility map, it also shows every bug as a red dot.
 - A small **regroup arrow** around your trooper points to the nearest squadmate, with their name and distance, whenever you're split up (every class gets it).
-- When the squad goes down, your carried samples cash in as **credits** (10 credits per sample) for upgrades and perks back at camp.
+- When the squad goes down, the samples you're carrying are saved to your **sample balance**. Spend them on Suit Perks, or trade them for credits at camp.
+- **Super Samples** are rare purple pickups that only come from PlunderBugs. When anyone in the squad picks one up (bots too), every player gets it, and it's saved straight away.
 - Downed teammates lie on the floor and spectate. They get back up at the end of the round if anyone is still standing.
 
 ### Enemies
@@ -119,11 +127,14 @@ Perks come in three rarities: **Common, Rare and Epic**, shown by the colour of 
 - **Kamikazimite** (round 3+): glowing gas sac, rushes you and explodes. Kill it from range.
 - **Spitter** (round 5+): purple and hornless, keeps its distance and spits acid. About 20% rarer in Bug Jungle.
 - **LiteFly** (Bug Jungle only, round 8+): a green flying bug with a curled tail that fires plasma bolts from its glowing stinger. Faster and tougher than a Spitter but hits a little softer. Elemental weapons do 50% more damage to it.
-- **Grophnaut** (every 10th round): an armoured boss with 500 health at round 10, 770 at round 20 and 1,040 from round 30. It roars, locks onto your direction and charges, trampling any trooper in its path. Sidestep to dodge; if it slams into a wall it's stunned for a moment. It explodes 1.5 seconds after it dies (watch for the pulsing red ring), so back off after the killing blow. DNA Bombs and Instant Kill don't work on it, and Cryo weapons only freeze it for 1 second. It has its own boss music that kicks in when one is close, and it always drops a power-up.
+- **Grophemite Shell Head** (Abandoned Outpost only, round 7+): a huge armoured head with a sharp tip. Its shell blocks 25% of damage from the front, but it takes full damage from the sides and behind. Hurt it fast and it slams its head into the ground and gets stuck for 4.4 s; the head then blocks 80% from the front, so flank it.
+- **Tiger Grophemite** (round 12+): striped, with a mane and 30% more health. Cobalt blue with black stripes at the outpost, orange in Bug Jungle. It crouches and pounces from 3 to 8.5 m for a big hit. One that arrives off everyone's screen is almost invisible until it attacks. Shooting it breaks the crouch, but not a leap already in the air.
+- **PlunderBug** (any round, 10% chance per round, both maps): a fat, worm-like bug that never attacks. It crawls around near the squad, and every hit knocks a sample loose. Kill it for 1 to 4 Super Samples. After 25 seconds it digs away, with a 50% chance of leaving 1 Super Sample behind. The round doesn't end until it's gone.
+- **Grophnaut** (every 10th round): an armoured boss with 650 health at round 10, 920 at round 20 and 1,190 at round 30, and armour that soaks 15% of every hit. It roars, locks onto your direction and charges, trampling any trooper in its path. Sidestep to dodge; if it slams into a wall it's stunned for a moment. It explodes 1.5 seconds after it dies (watch for the pulsing red ring), so back off after the killing blow. DNA Bombs and Instant Kill don't work on it, and Cryo weapons only freeze it for 1 second. It has its own boss music that kicks in when one is close, and it always drops a power-up.
 
 ### Power-ups
 Rare drops from bugs (and every Grophnaut):
-- **Double Samples:** twice the samples for 30 seconds.
+- **Double Samples:** twice the samples for 30 seconds (Super Samples aren't doubled).
 - **Instant Kill:** every hit kills for 30 seconds (except the Grophnaut).
 - **DNA Bomb:** wipes out every bug on the field (except the Grophnaut).
 - **Max Ammo:** refills ammo and grenades for the squad.
@@ -139,7 +150,7 @@ Press **4** to spend 50 of **your own** samples on a supply drop (you need to be
 - **Direct / relay:** without Steam you can join by IP address or a 5-letter relay code.
 - AI bots fill any empty seats. Everyone must run the same version of the game.
 - Friends can join while you're in camp, not mid-mission.
-- The host picks the map at the camp helicopter, and guests' camps and missions follow.
+- The host picks the map at the helipad computer, and guests' camps and missions follow.
 
 ### Credits
 The main menu (Play, Settings, Credits, Exit) has a **Credits** screen. Xenowarfare is made by Jodotz (idea, design, direction and prompts) with Claude, Anthropic's AI (code, art, music and sound): the game is built by prompting an AI, and the credits say so openly. It also lists the tools the game is built with and their licenses.
@@ -162,7 +173,7 @@ Volume, fullscreen and field of view (70 to 150%) from the main menu or the paus
 | Throw grenade | **G** |
 | Switch weapon | **1 / 2 / 3** or **Mouse wheel** |
 | Call resupply drop | **4** |
-| Interact (tents, buggy, gates, crates) | **E** |
+| Interact (tents, computers, buggy, gates, crates) | **E** |
 | Squad scoreboard (round, samples, each trooper's kills, assists, accuracy, downs, revives and health) | **Tab** (hold) |
 | Pause menu | **Esc** |
 | Return to camp after the mission ends | **Enter** |
@@ -171,15 +182,17 @@ Volume, fullscreen and field of view (70 to 150%) from the main menu or the paus
 ### Quick start
 1. From the main menu choose **Play**, then **Solo** or **Multiplayer**.
 2. In camp, visit the Barracks to pick a class and the Armory to check your weapons.
-3. Optionally set a starting round and add bots at the Briefing tent.
+3. Optionally set a starting round and add bots at the Round Select computer, and pick a map at the helipad.
 4. Walk to the Deployment Buggy and press **E**.
 5. Kill bugs, grab samples, open gates, and survive as long as you can.
-6. When it's over, press **Enter** to cash in your samples and upgrade back at camp.
+6. When it's over, press **Enter** to bank your samples and spend them back at camp.
 
 ### Tips
 - Keep moving. Bugs swarm from every side, and Spitters punish standing still.
 - Shoot Kamikazimites before they get close. Blowing up on their own gives you nothing.
-- Save samples for gates and resupply, but remember that anything you carry when the squad falls becomes credits.
+- Samples you carry when the squad falls are banked, so spending them on gates and resupply is a trade-off against perks.
+- A PlunderBug never fights back. Drop everything and shoot it before it digs away.
+- Shell Heads are soft from the side and from behind, and helpless while their head is stuck.
 - Egg sacs grow in rooms nobody is in, from round 4. Clear them before they hatch.
 - In Bug Jungle, stab plants hide on trail bends and by bridges, so don't cut corners when you run. Stay out of their red rings and shoot LiteFlies while their stinger is glowing. A frozen LiteFly drops out of the air and shatters.
 - Lost your squad? Follow the regroup arrow.
@@ -187,6 +200,36 @@ Volume, fullscreen and field of view (70 to 150%) from the main menu or the paus
 ---
 
 ## Changelog
+
+### BETA 0.5.1 (December 2026)
+Everyone in a squad needs 0.5.1 to play together.
+
+**New bugs**
+- **PlunderBug:** a fat, worm-like bug from its own family. Any round on either map has a 10% chance of one. It never attacks and crawls around near the squad with 2.5 times a Grophemite's health for that round. Every hit knocks a sample loose. Kill it for 1 to 4 Super Samples; after 25 seconds it digs away, with a 50% chance of leaving 1 Super Sample. The round waits for it.
+- **Tiger Grophemite** (round 12+, both maps): striped, with a mane. Outpost Tigers have cobalt blue fur with black stripes; Bug Jungle Tigers are orange. 30% more health and a pounce from 3 to 8.5 m that hits 40% harder than a bite. If it arrives off every player's screen it stays almost invisible until it attacks. Gunfire breaks its crouch but not a leap already in the air. 6% of spawns, rising to 10%.
+- **Grophemite Shell Head** (round 7+, Abandoned Outpost only; it doesn't appear in Bug Jungle for balance): armoured only from the front. Its shell blocks 25% of damage with its head up and 80% while its head is stuck in the ground (4.4 s, after taking about 30% of its health in a short burst). Hits from the sides and behind, burning and freezing do full damage. 5% more health, 5% slower. 6% of spawns, rising to 10%.
+- Beast Tamer can tame Tigers and Shell Heads too (not PlunderBugs).
+- **Grophnaut:** 650 health at round 10 (was 500), 920 at round 20, and a new armour that soaks 15% of every hit.
+
+**Super Samples and skins**
+- New currency: **Super Samples**, purple pickups that only PlunderBugs drop. When anyone in the squad picks one up (bots too), every player gets it, and it's saved straight away.
+- Epic perks now unlock with **2 Super Samples** instead of 100 kills. Beast Tamer still costs 150 credits after unlocking. Saves with 100 or more kills from before 0.5.1 keep Beast Tamer unlocked.
+- New **Guerilla Warrior** skin for each class, 4 Super Samples each. Click it in Class Select to preview, then press UNLOCK. Scout: ghillie and boonie hat. Soldier: headband and crossed ammo belts. Demolitionist: dynamite vest and rockets. Exterminator: hood, skull mask and salvaged fuel. Bots and Round Select previews wear standard armour.
+
+**Samples are now a currency**
+- Samples no longer turn into credits at the end of a run. They're saved as their own balance.
+- Common and Rare Suit Perks now cost samples: 6, 11, 15, 20 and 24 per level (Explosive 9, 14 and 18). Weapons and weapon upgrades still cost credits.
+- New **TRADE SAMPLES** button under the camp card. Sell samples for 10 credits each and Super Samples for 250 each, or buy either with credits at a 15% loss (10 samples for 118 credits, 1 Super Sample for 295).
+- New icons: credits are now cyan, and samples and Super Samples have their own icons. A currency bar with all three shows on the camp card and in the Perks, Armory and Class Select screens.
+- Existing saves keep their credits and start with 0 samples.
+
+**Camp: three areas**
+- The camp is now three fenced yards, each as big as the old camp, joined by wide paths with signposts: the buggy yard (where you start), the tent yard (Armory, Class Select and Suit Perks) and the helipad.
+- Round Select is now a computer in the buggy yard, and the map is picked at a computer on the helipad (press **E** to switch, host only in co-op). The helicopter no longer does anything when you press E.
+- The Deployment Buggy can drive into every yard, and the jungle camp covers all three yards.
+
+**Debug console (debug builds only)**
+- New commands: `/SpawnBug plunder|tiger|shellhead`, `/GiveSamples [amount]` (100 by default) and `/GiveSuperSamples [amount]` (10 by default).
 
 ### BETA 0.5 (December 2026)
 Everything planned for 0.4.2 ships as part of 0.5. Everyone in a squad needs 0.5 to play together.
