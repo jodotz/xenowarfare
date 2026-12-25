@@ -2,7 +2,7 @@
   <img src="XenoWarfare.ico" width="128" alt="Xenowarfare icon">
 </p>
 
-# Xenowarfare BETA version 0.5.3
+# Xenowarfare BETA version 0.5.3.1
 
 A top-down co-op shooter about a squad of armoured troopers holding the line against waves of Grophemites, an alien bug swarm that has overrun the Annex 06 research facility. Play solo with AI squadmates or team up online with up to 3 friends.
 
@@ -229,6 +229,14 @@ Volume, fullscreen and field of view (70 to 150%) from the main menu or the paus
 
 ## Changelog
 
+### BETA 0.5.3.1
+
+- **PlunderBug appearance.** A pale grey, segmented body wriggles along the ground. Four feelers sweep back from a dark grey head, with a cluster of three blue eyes on each side.
+- **PlunderBug health.** 2.5× → approximately 5× an adult Grophemite’s HP for the same round (**+100%**). The game doubles the previous rounded HP total.
+- **PlunderBug escape time.** 25 seconds → 20 seconds (**−20%**). The timer starts when the bug can take damage.
+- **PlunderBug size.** 1.00× → 1.12× (**+12%**). The hit area grows with the model.
+- **Interface.** Blue panels, gold selection markers and clearer prompts help you choose a class, set up gear and find your way from camp to your first mission.
+
 ### BETA 0.5.3
 
 **Camp and equipment**
@@ -324,7 +332,7 @@ Everyone in a squad needs 0.5.2 to play together. Damage numbers here are base (
 Everyone in a squad needs 0.5.1 to play together.
 
 **New bugs**
-- **PlunderBug:** a fat, worm-like bug from its own family. Any round on either map has a 10% chance of one. It never attacks and crawls around near the squad with 2.5 times a Grophemite's health for that round. Every hit knocks a sample loose. Kill it for 1 to 4 Super Samples; after 25 seconds it digs away, with a 50% chance of leaving 1 Super Sample. The round waits for it.
+- **PlunderBug:** a legless, pale grey caterpillar with a charcoal head and blue eyes on both sides. Any round on either map has a 10% chance of one. It never attacks and crawls around near the squad with roughly five times an adult Grophemite’s health for that round. Every hit knocks a sample loose. Kill it for 1 to 4 Super Samples; after 20 seconds it digs away, with a 50% chance of leaving 1 Super Sample. The round waits for it.
 - **Tiger Grophemite** (round 12+, both maps): striped, with a mane. Outpost Tigers have cobalt blue fur with black stripes; Bug Jungle Tigers are orange. 30% more health and a pounce from 3 to 8.5 m that hits 40% harder than a bite. If it arrives off every player's screen it stays almost invisible until it attacks. Gunfire breaks its crouch but not a leap already in the air. 6% of spawns, rising to 10%.
 - **Grophemite Shell Head** (round 7+, Abandoned Outpost only; it doesn't appear in Bug Jungle for balance): armoured only from the front. Its shell blocks 25% of damage with its head up and 80% while its head is stuck in the ground (4.4 s, after taking about 30% of its health in a short burst). Hits from the sides and behind, burning and freezing do full damage. 5% more health, 5% slower. 6% of spawns, rising to 10%.
 - Beast Tamer can tame Tigers and Shell Heads too (not PlunderBugs).
