@@ -2,7 +2,7 @@
   <img src="XenoWarfare.ico" width="128" alt="Xenowarfare icon">
 </p>
 
-# Xenowarfare BETA version 0.5.2
+# Xenowarfare BETA version 0.5.3
 
 A top-down co-op shooter about a squad of armoured troopers holding the line against waves of Grophemites, an alien bug swarm that has overrun the Annex 06 research facility. Play solo with AI squadmates or team up online with up to 3 friends.
 
@@ -27,7 +27,7 @@ Made with Redot 26.1 (C# / .NET 8). Runs on Windows and Linux.
 | ![Suit Perks](screenshot-suit-perks.jpg) | ![Weapon Armory](screenshot-armory.jpg) |
 | **Suit Perks** with the new 0.5.2 perks | **Weapon Armory** comparing the PAP-4 (18x4 damage) with the SBS-1 |
 | ![Class Select](screenshot-class-select.jpg) | ![Trade Samples](screenshot-trade-samples.jpg) |
-| **Class Select** with each class's perk and the Guerilla Warrior skins | **Trade Samples**: swap samples and Super Samples for credits |
+| **Class Select** in 0.5.2 | **Trade Samples**: swap samples and Super Samples for credits |
 | ![Round Select](screenshot-round-select.jpg) | |
 | **Round Select** with live round previews | |
 
@@ -44,8 +44,9 @@ The camp card shows your three currencies: **credits** (cyan), **samples** and *
   - **Armory tab:** browse the weapons you own (primaries, secondaries, melee and throwables) with a 3D preview, a **Description** tab (shown first) that explains what the weapon does, a **Stats** tab with full stats, and coloured dots showing which classes can use it. **Class only** hides weapons your current class can't carry. Upgrade weapons with credits (each level adds +5% of the base damage, up to level 15 for +75%), equip them, and use **Compare weapon** to see two weapons' stats side by side. Hold **Ctrl** to see base (level 0) stats.
   - **Weapon Shop tab:** you start with the stock weapons. Everything else is bought here with credits, then shows up in the Armory and the loadout pickers. Use the search bar to filter by tag (for example "elemental", "rifle" or "scout").
   - Each weapon shows tags such as PRIMARY, STANDARD or RIFLE. Click a section header (Primaries, Secondaries...) to fold it away.
-  - **Loadout tab:** see your current class's primary, secondary, melee, grenade and equipped perks. Save up to **10 named loadouts per class**, then equip, rename or clear them any time.
-- **Barracks (Class Select):** full screen, with a big picture card for each class showing its armour, role, stats, class perk and weapons. Pick your class and its primary and secondary here. This is also where you unlock and wear class skins.
+  - **Loadout tab:** Choose your primary, secondary, melee weapon and throwable. Use **Add loadout** to save your gear, perks and skin in one of **four named loadouts per class**. Only saved entries appear. Equip **Default** for stock weapons and no perks.
+- **Barracks (Class Select):** Choose a class and loadout. Each card shows the equipped skin and loadout name. In camp, the four weapon icons appear on the right.
+- **Character Customizations:** Use the computer near the Class Select and Suit Perks tents to preview, unlock and wear skins for each class's active loadout.
 - **Lab (Suit Perks):** a full-screen perk grid. Click a perk to see its details, buy levels and equip it. Your 4 equipped perks show as icons along the bottom of the screen; click a slot to select it and click again to unequip.
 - **Round Select computer** (buggy yard): a full-screen grid of snapshots showing what each round looks like in game. Click a round (or use the arrow keys) to preview it in the big 3D view (drag to orbit, mouse wheel to zoom, double-click to reset) along with which bugs to expect. Previewing doesn't change anything: press **START ON ROUND**, hit **Enter** or double-click a round to lock it in as your starting round (1 to 20). The locked round is tagged **START** in the grid. The previews and intel match the map picked at the helipad. The host also sets up AI squadmates and their difficulty.
 - **Map Select computer** (helipad): press **E** to switch the next mission between **Abandoned Outpost** and **Bug Jungle**. The camp changes to match: picking Bug Jungle turns all three yards into jungle clearings. In co-op the host picks and everyone follows.
@@ -67,13 +68,13 @@ Every class has a **class perk**, shown on its Class Select card:
 - **Demolitionist:** carries 1 extra of any throwable except Tomo-Hawks (5 Blast Grenades, 3 Cryo Bombs, 4 PartyBombs). Missions still start with at most 4 grenades; the 5th comes from the round refill or a resupply.
 - **Exterminator:** a bug radar. Once it picks up a facility map, every bug shows on its minimap: red for regular bugs, purple for special breeds, a big dark red mark for a boss and green for tamed bugs.
 
-Each class has its own armour design: the Scout runs light with slim shoulders and a scarf, the Soldier wears heavy layered plating, the Demolitionist has a blast collar, face shield and grenade bandolier, and the Exterminator carries twin fuel tanks and a respirator. Each class can also unlock a **Guerilla Warrior** skin for 4 Super Samples: camouflage over the plates and home-made jungle gear (Scout: ghillie and boonie hat; Soldier: headband and crossed ammo belts; Demolitionist: dynamite vest and rockets; Exterminator: hood, skull mask and salvaged fuel). Each keeps a cloth in the class colour so you can still tell the classes apart. Each class remembers its own perks and weapon picks. Every class starts with the Ion Blade and Blast Grenades. Each loadout has four slots (primary, secondary, melee and throwable), and you can swap any of them in the Class tent or the Armory's Loadout tab. Saved loadouts remember all four.
+Each class has its own armour design: the Scout runs light with slim shoulders and a scarf, the Soldier wears heavy layered plating, the Demolitionist has a blast collar, face shield and grenade bandolier, and the Exterminator carries twin fuel tanks and a respirator. Each class can also unlock a **Guerilla Warrior** skin for 4 Super Samples: camouflage over the plates and home-made jungle gear (Scout: ghillie and boonie hat; Soldier: headband and crossed ammo belts; Demolitionist: dynamite vest and rockets; Exterminator: hood, skull mask and salvaged fuel). Each keeps a cloth in the class colour so you can still tell the classes apart. Each class remembers its own perks and weapon picks. Every class starts with the Ion Blade and Blast Grenades. Each loadout has four slots (primary, secondary, melee and throwable), and you can swap any of them in the Armory's Loadout tab. Saved loadouts remember all four.
 
 ### Weapons
 - **KKC:** very fast-firing (9.1 shots/s), 30-round magazine, quick 1.0 s reload.
 - **MSG:** huge close-range damage and knockback, 6 shells. Running it dry forces a slower 1.67 s reload.
 - **Sticky Launcher:** charges land where you aim and stick to bugs. Detonate them with right-click. A charge stuck to a live bug hits 50% harder. 4.0 m blast radius, 30 reserve charges.
-- **Cinder Thrower:** short-range flamethrower that sets bugs on fire. 30-round tank.
+- **Cinder Thrower:** short-range flamethrower that sets bugs on fire. 50-round tank and 200 rounds in reserve.
 - **Service Pistol:** dependable sidearm with the same damage at any range and a fast reload.
 - **Courier Pistol:** faster-firing sidearm that hits harder up close but loses damage at long range.
 - **Ion Blade:** melee sword, no ammo needed.
@@ -228,6 +229,38 @@ Volume, fullscreen and field of view (70 to 150%) from the main menu or the paus
 
 ## Changelog
 
+### BETA 0.5.3
+
+**Camp and equipment**
+
+- Class Select shows each class’s loadout name and skin. Switch saved loadouts on the class card. Use the Armory to edit individual weapons.
+- Each class now has four custom loadouts, down from ten, plus **Default** for stock weapons and no perks. The list grows as you save. Older saves keep their extra entries on disk.
+- Use the **Character Customizations** computer in the tent yard to change skins. Each saved loadout remembers its own skin.
+- Four icons on the right show your equipped gear in camp. During combat, weapon descriptions are available in the Armory and the HUD shows charge progress while charging.
+- A new skippable intro plays at launch.
+
+**Weapon balance**
+
+Percentages show the change relative to the previous value, rounded to one decimal place. Damage uses level 0 values.
+
+| Weapon | Stat | Before | After | Change |
+|---|---|---:|---:|---:|
+| **Cinder Thrower** | Magazine | 30 | 50 | **+66.7%** |
+| **Cinder Thrower** | Reserve ammo | 120 | 200 | **+66.7%** |
+| Courier Pistol | Base damage | 26.6667 | 27 | +1.2% |
+| Courier Pistol | Long-range damage | 23.3333 | 23 | −1.4% |
+| Cryothrower | Base and long-range damage | 4.6667 | 5 | +7.1% |
+| Ion Blade | Base and long-range damage | 51.4286 | 51 | −0.8% |
+| LP3 | Base damage | 21.3333 | 21 | −1.6% |
+| KKC | Long-range damage | 9.3333 | 9 | −3.6% |
+| SBS-1 | Long-range damage | 26.6667 | 27 | +1.2% |
+| Zap Gun | Base and long-range damage | 16.6667 | 17 | +2% |
+
+**Combat fixes**
+
+- Integrity and damage now use whole numbers. Weapon timing, range and multipliers retain fractional values.
+- Fixed a zero-scale transform that could cause a matrix inversion error during enemy death animations.
+
 ### BETA 0.5.2 (December 2026)
 Everyone in a squad needs 0.5.2 to play together. Damage numbers here are base (level 0) values.
 
@@ -246,28 +279,28 @@ Everyone in a squad needs 0.5.2 to play together. Damage numbers here are base (
 - Rare (3 levels, paid in samples): **Camaraderie** (+30% companion health per level: turrets, tamed bugs and Cyworms), **Fast Lazers** (+10% fire rate for weapons tagged Energy per level), **Scavenger** (each kill has a 10% chance to drop an ammo satchel only you can see; it lasts 20 s and gives 4% max ammo and 4% health per level), **Slicer** (+50% melee damage per level).
 - Epic (unlock with 2 Super Samples, then buy for 12 samples): **Stealth Pheromone** (each kill has a 5% chance to leave a pheromone cloud only you can see; it lasts 15 s, and stepping in hides you from bugs for 6 s), **Vampirism** (10% of the damage you deal with your own weapons heals you), **The Calvary** (your resupply crate lands with an auto turret: 150 health, 150 ammo, 20 damage dropping to 18 past 5 m, 9 m range, 4.8 shots/s; it stays until it's out of ammo or destroyed).
 - Every Epic perk, Beast Tamer included, now costs **12 samples** after its 2 Super Sample unlock (was 150 credits).
-- **Explosive** perk: +15% damage per level with Explosive weapons (was +20%).
+- **Explosive** perk: +20% → +15% damage per level with Explosive weapons (−25%).
 - The perk table here and the Suit Perks screen now list perks by rarity: Common, then Rare, then Epic.
 
 **Class perks**
 - **Scout:** now the only class that starts with the minimap, and its map marks points of interest: facility maps, the resupply crate, closed gates, nests, samples, power-ups and Super Samples. The bug radar moved to the Exterminator.
 - **Exterminator:** after picking up a facility map, sees every bug on the minimap: red for regular bugs, purple for special breeds, big dark red for a boss and green for tamed bugs.
 - **Soldier:** takes 20% less damage at 50% health or lower (Soldier bots too).
-- **Demolitionist:** carries 1 extra of any throwable instead of a bigger grenade belt, so 5 Blast Grenades (was 6) and 3 Cryo Bombs. Missions start with up to 4; the 5th comes from the round refill or a resupply.
+- **Demolitionist:** carries 1 extra of any throwable instead of a bigger grenade belt, so 6 → 5 Blast Grenades (−16.7%) and 3 Cryo Bombs. Missions start with up to 4; the 5th comes from the round refill or a resupply.
 - Each class's perk is shown on its Class Select card. The class art is smaller so the loadout pickers fit on a 1280x720 screen.
 
 **Weapon balance**
-- **ShockBomb:** carry 3 (was 4). The lightning now jumps from bug to bug every 0.4 s, so bugs that walk into range before the next jump get caught.
-- **X-Bow:** 9 spare bolts (was 11). Healing bolts now use normal bolts instead of having their own 5 per run.
+- **ShockBomb:** carry 4 → 3 (−25%). The lightning now jumps from bug to bug every 0.4 s, so bugs that walk into range before the next jump get caught.
+- **X-Bow:** 11 → 9 spare bolts (−18.2%). Healing bolts now use normal bolts instead of having their own 5 per run.
 - **Zap Gun:** the charge blast hits every bug within 2.6 m of where it lands, measured to the bug's body, and a ring on the floor shows the area.
-- **Cryothrower:** from the 4th hit in a row, every hit has a 50% chance to freeze (was a sure freeze on every 5th hit). Hits still fade after 1.25 s.
+- **Cryothrower:** from the 4th hit in a row, every hit has a 50% chance to freeze (100% → 50% on hit five, −50%). Hits still fade after 1.25 s.
 - **Log&Launcher:** a log that hits a bug directly now does +50% damage, like the other Demolitionist primaries.
-- **Cryo Bomb:** base damage 7 (was 10).
-- **Freeze** now lasts 3 seconds for every freezing weapon (was 2.5). The Grophnaut is frozen for 1.2 seconds.
-- **Katana:** 48 damage (was 44), heavy swing 68 (was 62), reach 3.0 m (was 2.8). The heavy swing now cuts straight down.
+- **Cryo Bomb:** base damage 10 → 7 (−30%).
+- **Freeze** now lasts 2.5 → 3 seconds (+20%) for every freezing weapon. The Grophnaut is frozen for 1.2 seconds.
+- **Katana:** damage 44 → 48 (+9.1%), heavy swing 62 → 68 (+9.7%), reach 2.8 → 3.0 m (+7.1%). The heavy swing now cuts straight down.
 
 **Grophnaut**
-- 720 health at round 10 (was 650), 990 at round 20, and its armour now soaks 20% of every hit (was 15%). It always drops 1 Super Sample.
+- Round 10 health 650 → 720 (+10.8%), 990 at round 20, and its armour now soaks 15% → 20% of every hit (+33.3%). It always drops 1 Super Sample.
 
 **Armory**
 - Right below the weapon's 3D model there are now two tabs: **Description** (open by default), which explains what the weapon does in a few lines, and **Stats**. Every weapon has its own description. Comparing two weapons switches to Stats.
@@ -295,7 +328,7 @@ Everyone in a squad needs 0.5.1 to play together.
 - **Tiger Grophemite** (round 12+, both maps): striped, with a mane. Outpost Tigers have cobalt blue fur with black stripes; Bug Jungle Tigers are orange. 30% more health and a pounce from 3 to 8.5 m that hits 40% harder than a bite. If it arrives off every player's screen it stays almost invisible until it attacks. Gunfire breaks its crouch but not a leap already in the air. 6% of spawns, rising to 10%.
 - **Grophemite Shell Head** (round 7+, Abandoned Outpost only; it doesn't appear in Bug Jungle for balance): armoured only from the front. Its shell blocks 25% of damage with its head up and 80% while its head is stuck in the ground (4.4 s, after taking about 30% of its health in a short burst). Hits from the sides and behind, burning and freezing do full damage. 5% more health, 5% slower. 6% of spawns, rising to 10%.
 - Beast Tamer can tame Tigers and Shell Heads too (not PlunderBugs).
-- **Grophnaut:** 650 health at round 10 (was 500), 920 at round 20, and a new armour that soaks 15% of every hit.
+- **Grophnaut:** round 10 health 500 → 650 (+30%), 920 at round 20, and a new armour that soaks 15% of every hit.
 
 **Super Samples and skins**
 - New currency: **Super Samples**, purple pickups that only PlunderBugs drop. When anyone in the squad picks one up (bots too), every player gets it, and it's saved straight away.
@@ -350,15 +383,15 @@ Everything planned for 0.4.2 ships as part of 0.5. Everyone in a squad needs 0.5
 
 **Weapon balance**
 - Shock stun time raised from 1 s to 1.5 s for all shock weapons: the Zap Gun, its charge shot and the ShockBomb chain (the Grophnaut still takes half). The Armory now shows a "Shock stun" row.
-- Little Beppy (rework): fire rate 6.2/s → 6/s, damage 13 → 14, range 10.5 m → 10 m, turret health 80 → 75. Bugs now actually target Little Beppy the same way they target players: they chase it, bite it, spit at it and blow up next to it.
-- Cryothrower (buff): damage 3 → 7, reserve 120 → 160. Holding fire is now one continuous stream. Each hit slows a bug down before it freezes (up to about half speed), and keeping the stream on a frozen bug holds it frozen.
-- Service Pistol (rework): damage 25 → 26, long-range damage 25 → 24 (past 7 m), reserve 48 → 72.
-- Log&Launcher (buff): fire rate 2.7/s → 2.9/s, reload 1.31 s → 1.29 s, reserve 27 → 36.
-- KKC (buff): reserve 96 → 120.
-- Cinder Thrower (buff): reserve 100 → 120.
-- SBS-1 (buff): reserve 40 → 48.
-- Molotov (buff): damage 65 → 71, fire spread 4 m → 5 m.
-- Zap Gun (buff): damage 18 → 20.
+- Little Beppy (rework): fire rate 6.2/s → 6/s (-3.2%), damage 13 → 14 (+7.7%), range 10.5 m → 10 m (-4.8%), turret health 80 → 75 (-6.3%). Bugs now actually target Little Beppy the same way they target players: they chase it, bite it, spit at it and blow up next to it.
+- Cryothrower (buff): damage 3 → 7 (+133.3%), reserve 120 → 160 (+33.3%). Holding fire is now one continuous stream. Each hit slows a bug down before it freezes (up to about half speed), and keeping the stream on a frozen bug holds it frozen.
+- Service Pistol (rework): damage 25 → 26 (+4%), long-range damage 25 → 24 (-4%) (past 7 m), reserve 48 → 72 (+50%).
+- Log&Launcher (buff): fire rate 2.7/s → 2.9/s (+7.4%), reload 1.31 s → 1.29 s (-1.5%), reserve 27 → 36 (+33.3%).
+- KKC (buff): reserve 96 → 120 (+25%).
+- Cinder Thrower (buff): reserve 100 → 120 (+20%).
+- SBS-1 (buff): reserve 40 → 48 (+20%).
+- Molotov (buff): damage 65 → 71 (+9.2%), fire spread 4 m → 5 m (+25%).
+- Zap Gun (buff): damage 18 → 20 (+11.1%).
 - New **Special** tag for every weapon with a right-click action: Sticky Launcher, Zap Gun, X-Bow and Aegis & Shield.
 
 **Squad and scoreboard**
@@ -434,7 +467,7 @@ Jungle update.
 - Grophnaut: its death blast now goes off **1.5 seconds after it dies**, with a pulsing red warning ring, so you have time to get clear. It's now immune to the DNA Bomb and Instant Kill.
 
 **Squad**
-- Scout is now **25% faster** (was 19%).
+- Scout is now faster by **19% → 25%** (+31.6% to the speed bonus).
 - New Scout bug radar: every bug shows as a red dot on the Scout's minimap, even without a facility map. The Grophnaut shows as a bigger dot.
 - New regroup arrow for every class: when you're 9 m or more from your squad, a small arrow circles your trooper pointing to the nearest squadmate, with their name and distance. It prefers human players over bots.
 - New Tab scoreboard: round, map and wave at the top with the squad's samples, then a card per trooper with class colour, health (or DOWN), kills, assists, samples held, collected and spent, a YOU tag and a TOP KILLS tag, plus squad totals.
@@ -443,7 +476,7 @@ Jungle update.
 - New **Weapon Shop** tab in the Weapons tent. You start with the stock weapons; the new weapons are bought with credits: Assault Rifle 900, Scatter Blaster 900, Log&Launch 900, Cryothrower 900, LP3 700, Katana 600, Molotov 600, Cryo Bomb 600, Little Beppy 1,000.
 - New **Class only** button in the Armory tab shows just the weapons your current class can use.
 - Hold **Ctrl** in the Armory or Shop to see a weapon's base (level 0) stats, handy for comparing.
-- Upgrades now add **+5%** of base damage per level (was about +3.3%), so level 15 is +75% (was +50%). Base damage is unchanged, so every weapon hits harder at high levels.
+- Upgrades now add about +3.3% → +5% of base damage per level (about +51.5%), so the level 15 bonus rose from +50% → +75% (+50%). Base damage is unchanged, so every weapon hits harder at high levels.
 
 **New weapons** (damage at max level 15, each with its own sounds)
 - **Assault Rifle** (Soldier primary, Standard ammo): 35 damage (28 past 9 m), 8 shots/s, 35-round magazine, 150 reserve, 1.5 s reload, 14 m range.
@@ -460,8 +493,8 @@ Jungle update.
 - Loadouts now have melee and throwable slots too. The Ion Blade and Blast Grenade work for every class, the Katana is Soldier-only, the Molotov is Exterminator-only and the Cryo Bomb is for the Demolitionist and Exterminator.
 
 **Weapon balance** (damage at level 15)
-- Magnetic Shotgun (buff): base damage 60 → 69, now 121 at max (70 at long range).
-- Blast Grenade (buff): 166 at max (was 163).
+- Magnetic Shotgun (buff): base damage 60 → 69 (+15%), now 121 at max (70 at long range).
+- Blast Grenade (buff): 163 → 166 at max (+1.8%).
 
 **Fixes and interface**
 - Round Select: picking a round is now a separate step. Clicking or using the arrow keys only previews a round; press **START ON ROUND**, **Enter** or double-click to lock it in, and the locked round is tagged **START**. No more starting on the round you were just looking at.
@@ -500,23 +533,23 @@ Balance and interface update.
 
 **Perks**
 - Perks now have rarities: Common, Uncommon, Rare, Epic and Legendary. All current perks are Common.
-- Toughness (nerf): 5% → **4%** less incoming damage per level.
-- Regen (nerf): 2% → **0.5%** integrity per second per level, after 2 s without firing.
-- Pistol Mastery (buff): +20% → **+25%** damage with pistols per level (still stacks with Gunslinger).
+- Toughness (nerf): 5% → **4%** (-20%) less incoming damage per level.
+- Regen (nerf): 2% → **0.5%** (-75%) integrity per second per level, after 2 s without firing.
+- Pistol Mastery (buff): +20% → **+25%** (+25%) damage with pistols per level (still stacks with Gunslinger).
 
 **Weapon levels**
-- Max weapon level raised from 10 to **20**. Each level now adds +2.5% damage (was +5%), so a level 20 weapon matches the old level 10 at +50%.
+- Max weapon level raised from 10 → **20** (+100%). Damage per level changed from +5% → +2.5% (−50%), so a level 20 weapon matches the old level 10 at +50%.
 - Existing upgrades carry over at their current level, so a level 10 weapon now has +25% and room to grow.
 
 **Weapon balance** (damage at level 20)
-- Service Pistol (buff): damage, short and long range, 33 → 37. Reload 0.85 s → 0.69 s. Range 11 m → 12 m.
-- Courier Pistol (rework): damage 39 → 40. Long-range damage 39 → 35. Range 11.5 m → 11 m. Fire rate 4.2/s → 4.5/s. Magazine 12 → 10. Reload 0.83 s → 0.86 s.
-- Cinder Thrower (rework): damage 26 → 30. Magazine 25 → 30. Reload 1.45 s → 1.61 s.
-- Sticky Launcher (buff): reserve ammo 24 → 30. Blast radius 3.8 m → 4.0 m.
-- Kestrel SMG (rework): long-range damage 15 → 14. Range 11 m → 10 m. Fire rate 8.7/s → 9.1/s. Magazine 24 → 30. Reload 1.14 s → 1.00 s.
-- Magnetic Shotgun (rework): damage 84 → 90. Long-range damage 52 → 60. Range 7.2 m → 6.5 m. Fire rate 1.9/s → 1.8/s. Magazine 5 → 6. Reload 0.72 s → 0.8 s. New empty-magazine reload: 1.67 s.
-- Ion Blade (rework): damage 69 → 75. Swing rate 2.3/s → 2.1/s.
-- Blast Grenade (rework): damage 132 → 140. Blast radius 3.7 m → 3.5 m.
+- Service Pistol (buff): damage, short and long range, 33 → 37 (+12.1%). Reload 0.85 s → 0.69 s (-18.8%). Range 11 m → 12 m (+9.1%).
+- Courier Pistol (rework): damage 39 → 40 (+2.6%). Long-range damage 39 → 35 (-10.3%). Range 11.5 m → 11 m (-4.3%). Fire rate 4.2/s → 4.5/s (+7.1%). Magazine 12 → 10 (-16.7%). Reload 0.83 s → 0.86 s (+3.6%).
+- Cinder Thrower (rework): damage 26 → 30 (+15.4%). Magazine 25 → 30 (+20%). Reload 1.45 s → 1.61 s (+11%).
+- Sticky Launcher (buff): reserve ammo 24 → 30 (+25%). Blast radius 3.8 m → 4.0 m (+5.3%).
+- Kestrel SMG (rework): long-range damage 15 → 14 (-6.7%). Range 11 m → 10 m (-9.1%). Fire rate 8.7/s → 9.1/s (+4.6%). Magazine 24 → 30 (+25%). Reload 1.14 s → 1.00 s (-12.3%).
+- Magnetic Shotgun (rework): damage 84 → 90 (+7.1%). Long-range damage 52 → 60 (+15.4%). Range 7.2 m → 6.5 m (-9.7%). Fire rate 1.9/s → 1.8/s (-5.3%). Magazine 5 → 6 (+20%). Reload 0.72 s → 0.8 s (+11.1%). New empty-magazine reload: 1.67 s.
+- Ion Blade (rework): damage 69 → 75 (+8.7%). Swing rate 2.3/s → 2.1/s (-8.7%).
+- Blast Grenade (rework): damage 132 → 140 (+6.1%). Blast radius 3.7 m → 3.5 m (-5.4%).
 
 **Visuals**
 - Each class now has its own armour design (Scout, Soldier, Demolitionist and Exterminator all look different).
