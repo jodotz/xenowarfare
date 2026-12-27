@@ -2,7 +2,7 @@
   <img src="XenoWarfare.ico" width="128" alt="Xenowarfare icon">
 </p>
 
-# Xenowarfare BETA version 0.5.4
+# Xenowarfare BETA version 0.5.4.1
 
 A top-down co-op shooter about a squad of armoured troopers holding the line against waves of Grophemites, an alien bug swarm that has overrun the Annex 06 research facility. Play solo with AI squadmates or team up online with up to 3 friends.
 
@@ -63,7 +63,7 @@ The camp card shows your three currencies: **credits** (cyan), **samples** and *
 | **Exterminator** | 120 | Normal | 4 | Cinder Thrower, Service Pistol, Ion Blade |
 
 Every class has a **class perk**, shown on its Class Select card:
-- **Scout:** the only class that starts with the minimap. It also marks points of interest: facility maps (white squares), the resupply crate (orange square), closed gates (tan squares), egg sac nests (rings), and diamonds for samples (teal), power-ups (yellow) and Super Samples (purple).
+- **Scout:** the only class that starts with the minimap. It also marks points of interest: facility maps (white squares), closed gates (tan squares), egg sac nests (rings), and diamonds for samples (teal), power-ups (yellow) and Super Samples (purple).
 - **Soldier:** at 50% health or lower, takes 20% less damage. Soldier bots get it too.
 - **Demolitionist:** carries 1 extra of any throwable except Tomo-Hawks (5 Blast Grenades, 3 Cryo Bombs, 3 PartyBombs). Missions still start with at most 4 grenades; the 5th comes from the round refill or a resupply.
 - **Exterminator:** a bug radar. Once it picks up a facility map, every bug shows on its minimap: red for regular bugs, purple for special breeds, a big dark red mark for a boss and green for tamed bugs.
@@ -141,7 +141,7 @@ Perks come in three rarities: **Common, Rare and Epic**, shown by the colour of 
   - **Bug Jungle:** twelve clearings linked by muddy trails, two rivers with log bridges, ponds, temple ruins, a crashed lander, a hive mound, a waterfall and a colossal root cathedral. Nobody can wade through water, but shots and spit fly right over it. The canopy fades out around your trooper so you never lose sight of the squad. Watch out for **stab plants** on trail bends, by bridges and in dead ends: thorny plants that rear back and stab anyone who gets too close. A red ring warns you just before they strike. The map has its own music.
 - Survive endless rounds of Grophemites. Each round brings more bugs, with a short break between rounds.
 - **Bug samples** drop from kills. Pool them as a squad to open **security gates** and push deeper into the facility, or spend your own to call in resupply.
-- Pick up a **facility map** to fill in your minimap (Scouts start with it). An Exterminator with the map also sees every bug on it.
+- Pick up a **facility map** to fill in your minimap (Scouts start with it). An Exterminator with the map also sees every bug on it. Anyone with a map sees a called-in resupply crate as a green square.
 - In combat the mouse pointer is a round **crosshair**. It turns red over a bug and fades past your weapon's range. Launchers, the X-Bow and the Zap Gun's charged blast show their flight path and landing spot before you fire. Turn on **Show blast radius** in Settings to also see how big the blast will be.
 - A small **regroup arrow** around your trooper points to the nearest squadmate, with their name and distance, whenever you're split up (every class gets it).
 - When the squad goes down, the samples you're carrying are saved to your **sample balance**. Spend them on Suit Perks, or trade them for credits at camp.
@@ -168,7 +168,7 @@ Rare drops from bugs (and every Grophnaut):
 - **Full Heal:** restores the whole squad's integrity.
 
 ### Resupply
-Press **4** to spend 50 of **your own** samples on a supply drop (you need to be carrying at least 50). It lands at your cursor after 8 seconds (stand clear, the landing hurts!). Walk up and press **E** for full ammo, grenades and health, once per player. With **The Calvary** perk, the crate brings an auto turret too.
+Press **4** to spend 50 of **your own** samples on a supply drop (you need to be carrying at least 50). It lands at your cursor after 8 seconds (stand clear, the landing hurts!). Walk up and press **E** for full ammo, grenades and health, once per player. With **The Calvary** perk, the crate brings an auto turret too. Anyone with a minimap (Scouts, or anyone who found the facility map) sees the crate as a green square.
 
 ### Multiplayer (co-op, up to 4 players)
 - **Steam (recommended):** with Steam running, press **Host Camp** on the Multiplayer page. Choose **Anyone can join** or **Passcode needed** and set your own passcode (upper and lower case don't matter).
@@ -232,6 +232,22 @@ Volume, fullscreen, field of view (70 to 150%) and **Show blast radius** (off by
 ---
 
 ## Changelog
+
+### BETA 0.5.4.1 (December 2026)
+Bug fix and co-op update. Everyone in a squad needs the same 0.5.4.1 build to play together.
+
+**Multiplayer**
+- Less lag for friends: your own trooper now moves the moment you press a key instead of waiting for the host to answer.
+- The game sends about 80% less network data during a match.
+- Bugs that died on the host's screen no longer stay standing on friends' screens.
+- Friends could stop being able to pick up samples (and other pickups) for the rest of a run after a power-up ran out. Fixed.
+
+**Minimap**
+- The resupply crate now shows as a **green square** for everyone with a map (Scouts, or anyone who picked up the facility map). Before, only Scouts saw it, as an orange square.
+
+**Fixes**
+- The trade buttons were missing from the Trade Samples menu in exported builds. They're back.
+- Fixed a secret that didn't show up properly in exported builds.
 
 ### BETA 0.5.4 (December 2026)
 Everyone in a squad needs the same 0.5.4 build to play together.
