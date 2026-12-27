@@ -14,23 +14,23 @@ Made with Redot 26.1 (C# / .NET 8). Runs on Windows and Linux.
 
 | | |
 |---|---|
-| ![The tent yard at camp](screenshot-camp.jpg) | ![The helipad and Map Select computer](screenshot-helipad.jpg) |
+| ![The tent yard at camp](screenshots/screenshot-camp.jpg) | ![The helipad and Map Select computer](screenshots/screenshot-helipad.jpg) |
 | The wider **tent yard**, with the Class Select computer on the right | The **helipad**, where the Map Select computer is |
-| ![The Character Customization screen](screenshot-customizations.jpg) | ![The emote wheel](screenshot-emotes.jpg) |
+| ![The Character Customization screen](screenshots/screenshot-customizations.jpg) | ![The emote wheel](screenshots/screenshot-emotes.jpg) |
 | **Character Customization**: loadout, skin, emotes and phrases for your class | Hold **I** for the **emote wheel** |
-| ![Class Select](screenshot-class-select.jpg) | ![Suit Perks](screenshot-suit-perks.jpg) |
+| ![Class Select](screenshots/screenshot-class-select.jpg) | ![Suit Perks](screenshots/screenshot-suit-perks.jpg) |
 | **Class Select**, now a computer in the tent yard | **Suit Perks** with the new 0.5.5 perks (here: Element Up) |
-| ![Weapon Armory](screenshot-armory.jpg) | ![Trade Samples](screenshot-trade-samples.jpg) |
+| ![Weapon Armory](screenshots/screenshot-armory.jpg) | ![Trade Samples](screenshots/screenshot-trade-samples.jpg) |
 | **Weapon Armory** comparing the PAP-4 (18x4 damage) with the SBS-1 | **Trade Samples**: swap samples and Super Samples for credits |
-| ![Torching bugs in the bigger Bug Jungle](screenshot-bug-jungle.jpg) | ![The PAP-4 shotgun in a fight](screenshot-pap4.jpg) |
+| ![Torching bugs in the bigger Bug Jungle](screenshots/screenshot-bug-jungle.jpg) | ![The PAP-4 shotgun in a fight](screenshots/screenshot-pap4.jpg) |
 | Torching a LiteFly on a trail in the rebuilt **Bug Jungle** | The **PAP-4** pump shotgun holding off a swarm, with the round crosshair |
-| ![A Da Bunka ground slam next to a Cyworm](screenshot-da-bunka.jpg) | ![A Splinter Bomb's child bombs going off](screenshot-splinter-bomb.jpg) |
+| ![A Da Bunka ground slam next to a Cyworm](screenshots/screenshot-da-bunka.jpg) | ![A Splinter Bomb's child bombs going off](screenshots/screenshot-splinter-bomb.jpg) |
 | A **Da Bunka** ground slam, with a **Cyworm** at the trooper's side | A **Splinter Bomb** bursting into four child bombs |
-| ![The Slow Cooker's aim preview](screenshot-aiming.jpg) | ![Tiger Grophemites and Shell Heads](screenshot-new-bugs.jpg) |
+| ![The Slow Cooker's aim preview](screenshots/screenshot-aiming.jpg) | ![Tiger Grophemites and Shell Heads](screenshots/screenshot-new-bugs.jpg) |
 | The **aim preview**: a launcher's flight path to the crosshair | **Tiger Grophemites** and a **Shell Head** pile in on the landing pad |
-| ![A PlunderBug dropping samples](screenshot-plunderbug.jpg) | ![A Grophnaut boss slams the squad](screenshot-grophnaut.jpg) |
+| ![A PlunderBug dropping samples](screenshots/screenshot-plunderbug.jpg) | ![A Grophnaut boss slams the squad](screenshots/screenshot-grophnaut.jpg) |
 | A **PlunderBug** spilling samples under Slow Cooker fire | A **Grophnaut** boss slams the squad at the **Abandoned Outpost** |
-| ![The end-of-run stats screen](screenshot-end-screen.jpg) | ![Round Select](screenshot-round-select.jpg) |
+| ![The end-of-run stats screen](screenshots/screenshot-end-screen.jpg) | ![Round Select](screenshots/screenshot-round-select.jpg) |
 | **Squad Down**: everyone's stats when the run ends | **Round Select** with live round previews |
 
 ---
