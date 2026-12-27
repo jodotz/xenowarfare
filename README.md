@@ -17,19 +17,19 @@ Made with Redot 26.1 (C# / .NET 8). Runs on Windows and Linux.
 | ![The tent yard at camp](screenshot-camp.jpg) | ![The helipad and Map Select computer](screenshot-helipad.jpg) |
 | The **tent yard**, one of camp's three areas | The **helipad**, where the Map Select computer is |
 | ![The PAP-4 shotgun in a fight](screenshot-pap4.jpg) | ![A Da Bunka ground slam next to a Cyworm](screenshot-da-bunka.jpg) |
-| The new **PAP-4** pump shotgun holding off a swarm | A **Da Bunka** ground slam, with a **Cyworm** at the trooper's side |
-| ![A Splinter Bomb's child bombs going off](screenshot-splinter-bomb.jpg) | ![A Tiger Grophemite and a Shell Head](screenshot-new-bugs.jpg) |
-| A **Splinter Bomb** bursting into four child bombs | A **Tiger Grophemite** and a **Shell Head** close in |
-| ![A PlunderBug dropping samples](screenshot-plunderbug.jpg) | ![Torching bugs in the Bug Jungle](screenshot-bug-jungle.jpg) |
-| A **PlunderBug** spilling samples and a Super Sample | Torching camo bugs in the **Bug Jungle** |
-| ![Fighting at the canyon checkpoint](screenshot-outpost.jpg) | ![A Grophnaut boss arrives on round 10](screenshot-grophnaut.jpg) |
-| Fighting at the canyon checkpoint of the **Abandoned Outpost** | A **Grophnaut** boss crashes round 10 |
+| The **PAP-4** pump shotgun holding off a swarm, with the round crosshair | A **Da Bunka** ground slam, with a **Cyworm** at the trooper's side |
+| ![A Splinter Bomb's child bombs going off](screenshot-splinter-bomb.jpg) | ![The Slow Cooker's aim preview](screenshot-aiming.jpg) |
+| A **Splinter Bomb** bursting into four child bombs | The **aim preview**: a launcher's flight path to the crosshair |
+| ![Tiger Grophemites and Shell Heads](screenshot-new-bugs.jpg) | ![A PlunderBug dropping samples](screenshot-plunderbug.jpg) |
+| **Tiger Grophemites** and a **Shell Head** pile in on the landing pad | A **PlunderBug** spilling samples under Slow Cooker fire |
+| ![Torching bugs in the Bug Jungle](screenshot-bug-jungle.jpg) | ![A Grophnaut boss slams the squad](screenshot-grophnaut.jpg) |
+| Torching camo bugs in the **Bug Jungle** | A **Grophnaut** boss slams the squad at the **Abandoned Outpost** |
+| ![Class Select](screenshot-class-select.jpg) | ![Character Customizations](screenshot-customizations.jpg) |
+| **Class Select**, the screen you start on at camp | **Character Customizations**: a skin for each class's loadout |
 | ![Suit Perks](screenshot-suit-perks.jpg) | ![Weapon Armory](screenshot-armory.jpg) |
-| **Suit Perks** with the new 0.5.2 perks | **Weapon Armory** comparing the PAP-4 (18x4 damage) with the SBS-1 |
-| ![Class Select](screenshot-class-select.jpg) | ![Trade Samples](screenshot-trade-samples.jpg) |
-| **Class Select** in 0.5.2 | **Trade Samples**: swap samples and Super Samples for credits |
-| ![Round Select](screenshot-round-select.jpg) | |
-| **Round Select** with live round previews | |
+| **Suit Perks**, sorted into categories (here: Stamin Up) | **Weapon Armory** comparing the PAP-4 (18x4 damage) with the SBS-1 |
+| ![Trade Samples](screenshot-trade-samples.jpg) | ![Round Select](screenshot-round-select.jpg) |
+| **Trade Samples**: swap samples and Super Samples for credits | **Round Select** with live round previews |
 
 ---
 
@@ -142,7 +142,7 @@ Perks come in three rarities: **Common, Rare and Epic**, shown by the colour of 
 - Survive endless rounds of Grophemites. Each round brings more bugs, with a short break between rounds.
 - **Bug samples** drop from kills. Pool them as a squad to open **security gates** and push deeper into the facility, or spend your own to call in resupply.
 - Pick up a **facility map** to fill in your minimap (Scouts start with it). An Exterminator with the map also sees every bug on it.
-- In combat the mouse pointer is a round **crosshair**. It turns red over a bug and fades past your weapon's range. Launchers, the X-Bow and the Zap Gun's charged blast show their flight path and blast circle before you fire.
+- In combat the mouse pointer is a round **crosshair**. It turns red over a bug and fades past your weapon's range. Launchers, the X-Bow and the Zap Gun's charged blast show their flight path and landing spot before you fire. Turn on **Show blast radius** in Settings to also see how big the blast will be.
 - A small **regroup arrow** around your trooper points to the nearest squadmate, with their name and distance, whenever you're split up (every class gets it).
 - When the squad goes down, the samples you're carrying are saved to your **sample balance**. Spend them on Suit Perks, or trade them for credits at camp.
 - **Super Samples** are rare purple pickups that come from PlunderBugs and Grophnauts. When anyone in the squad picks one up (bots too), every player gets it, and it's saved straight away.
@@ -183,7 +183,7 @@ Press **4** to spend 50 of **your own** samples on a supply drop (you need to be
 The main menu (Play, Settings, Credits, Exit) has a **Credits** screen. Xenowarfare is made by Jodotz (idea, design, direction and prompts) with Claude, Anthropic's AI (code, art, music and sound): the game is built by prompting an AI, and the credits say so openly. It also lists the tools the game is built with and their licenses.
 
 ### Settings
-Volume, fullscreen and field of view (70 to 150%) from the main menu or the pause menu.
+Volume, fullscreen, field of view (70 to 150%) and **Show blast radius** (off by default; draws the blast size on the aim preview) from the main menu or the pause menu.
 
 ---
 
@@ -224,7 +224,7 @@ Volume, fullscreen and field of view (70 to 150%) from the main menu or the paus
 - Egg sacs grow in rooms nobody is in, from round 4. Clear them before they hatch.
 - In Bug Jungle, stab plants hide on trail bends and by bridges, so don't cut corners when you run. Stay out of their red rings and shoot LiteFlies while their stinger is glowing. A frozen LiteFly drops out of the air and shatters.
 - Lost your squad? Follow the regroup arrow.
-- Your crosshair turns red over a bug and fades out past your weapon's range. With launchers and the X-Bow, the dotted path and circle show exactly where the shot will land.
+- Your crosshair turns red over a bug and fades out past your weapon's range. With launchers and the X-Bow, the aim preview shows exactly where the shot will land.
 - Rumour has it the Abandoned Outpost hides more than bugs. Bring every class along and keep your eyes open.
 - Bring a Scout to find samples and power-ups, and an Exterminator to see where the bugs are coming from.
 - The PAP-4 hits hardest within 3 m. Infect a few bugs early and the Cyworms will carry the fight for you.
@@ -238,7 +238,8 @@ Everyone in a squad needs the same 0.5.4 build to play together.
 
 **Aiming**
 - New round crosshair that follows the mouse in combat. It turns red over a bug and fades out past your weapon's range.
-- Grenade launchers (Sticky Launcher, Log&Launcher, Slow Cooker), the X-Bow and the Zap Gun's charged blast show their flight path and blast circle before you fire.
+- Grenade launchers (Sticky Launcher, Log&Launcher, Slow Cooker), the X-Bow and the Zap Gun's charged blast show their flight path and landing spot before you fire.
+- New **Show blast radius** setting (main menu settings and pause menu, off by default) adds a circle showing how big the blast will be.
 - Launcher shots and X-Bow bolts now land where you aim, in co-op too. X-Bow bolts explode at the crosshair instead of always flying their full 16 m.
 
 **Zap Gun rework**
