@@ -2,7 +2,7 @@
   <img src="XenoWarfare.ico" width="128" alt="Xenowarfare icon">
 </p>
 
-# Xenowarfare BETA version 0.5.5
+# Xenowarfare BETA version 0.5.7
 
 A top-down co-op shooter about a squad of armoured troopers holding the line against waves of Grophemites, an alien bug swarm that has overrun the Annex 06 research facility. Play solo with AI squadmates or team up online with up to 3 friends.
 
@@ -17,21 +17,23 @@ Made with Redot 26.1 (C# / .NET 8). Runs on Windows and Linux.
 | ![The tent yard at camp](screenshots/screenshot-camp.jpg) | ![The helipad and Map Select computer](screenshots/screenshot-helipad.jpg) |
 | The wider **tent yard**, with the Class Select computer on the right | The **helipad**, where the Map Select computer is |
 | ![The Character Customization screen](screenshots/screenshot-customizations.jpg) | ![The emote wheel](screenshots/screenshot-emotes.jpg) |
-| **Character Customization**: loadout, skin, emotes and phrases for your class | Hold **I** for the **emote wheel** |
+| **Character Customization**: loadout, skin, emotes and phrases for your class | Hold **I** for the **emote wheel**, here with the three new emotes |
 | ![Class Select](screenshots/screenshot-class-select.jpg) | ![Suit Perks](screenshots/screenshot-suit-perks.jpg) |
 | **Class Select**, now a computer in the tent yard | **Suit Perks** with the new 0.5.5 perks (here: Element Up) |
 | ![Weapon Armory](screenshots/screenshot-armory.jpg) | ![Trade Samples](screenshots/screenshot-trade-samples.jpg) |
 | **Weapon Armory** comparing the PAP-4 (18x4 damage) with the SBS-1 | **Trade Samples**: swap samples and Super Samples for credits |
 | ![Torching bugs in the bigger Bug Jungle](screenshots/screenshot-bug-jungle.jpg) | ![The PAP-4 shotgun in a fight](screenshots/screenshot-pap4.jpg) |
-| Torching a LiteFly on a trail in the rebuilt **Bug Jungle** | The **PAP-4** pump shotgun holding off a swarm, with the round crosshair |
+| Torching camo bugs on a trail in the rebuilt **Bug Jungle** | The **PAP-4** holding off a swarm; wounded bugs bleed green |
 | ![A Da Bunka ground slam next to a Cyworm](screenshots/screenshot-da-bunka.jpg) | ![A Splinter Bomb's child bombs going off](screenshots/screenshot-splinter-bomb.jpg) |
 | A **Da Bunka** ground slam, with a **Cyworm** at the trooper's side | A **Splinter Bomb** bursting into four child bombs |
 | ![The Slow Cooker's aim preview](screenshots/screenshot-aiming.jpg) | ![Tiger Grophemites and Shell Heads](screenshots/screenshot-new-bugs.jpg) |
 | The **aim preview**: a launcher's flight path to the crosshair | **Tiger Grophemites** and a **Shell Head** pile in on the landing pad |
 | ![A PlunderBug dropping samples](screenshots/screenshot-plunderbug.jpg) | ![A Grophnaut boss slams the squad](screenshots/screenshot-grophnaut.jpg) |
-| A **PlunderBug** spilling samples under Slow Cooker fire | A **Grophnaut** boss slams the squad at the **Abandoned Outpost** |
-| ![The end-of-run stats screen](screenshots/screenshot-end-screen.jpg) | ![Round Select](screenshots/screenshot-round-select.jpg) |
-| **Squad Down**: everyone's stats when the run ends | **Round Select** with live round previews |
+| A wounded **PlunderBug** oozing green as the squad cuts it down | A **Grophnaut** boss crashes round 10 at the **Abandoned Outpost** |
+| ![The end-of-run stats screen](screenshots/screenshot-end-screen.jpg) | ![Suit colors and palettes](screenshots/screenshot-colors.jpg) |
+| **Squad Down**: everyone's stats when the run ends | **Colors**: five suit colors from a palette you own |
+| ![Round Select](screenshots/screenshot-round-select.jpg) | ![Trooper Stats](screenshots/screenshot-trooper-stats.jpg) |
+| **Round Select** with live round previews | **Trooper Stats**: lifetime kills, games and weapons per class |
 
 ---
 
@@ -42,16 +44,19 @@ Camp is your hub between missions. It's three fenced yards joined by wide paths 
 
 The camp card shows your three currencies: **credits** (cyan), **samples** and **Super Samples** (purple).
 
+- **Trooper Stats:** click your class's face above the loadout pictures on the right of the camp screen. It shows your lifetime record from 0.5.7 on: bugs killed, assists, downs, games played and time played, your most fired and most used weapon, kills of every bug type, and kills, shots and time held for every weapon. Switch between **All classes** and each class with the tabs at the top. In co-op you can right-click a squadmate at camp to see their stats, switch between players, and use **Compare Squad** for a bar chart of every stat side by side.
+
 - **Weapons tent (Armory):** two tabs.
   - **Armory tab:** browse the weapons you own (primaries, secondaries, melee and throwables) with a 3D preview, a **Description** tab (shown first) that explains what the weapon does, a **Stats** tab with full stats, and coloured dots showing which classes can use it. **Class only** hides weapons your current class can't carry. Upgrade weapons with credits (each level adds +5% of the base damage, up to level 15 for +75%) and use **Compare weapon** to see two weapons' stats side by side. Hold **Ctrl** to see base (level 0) stats.
   - **Weapon Shop tab:** you start with the stock weapons. Everything else is bought here with credits, then shows up in the Armory and the loadout pickers. Use the search bar to filter by tag (for example "elemental", "rifle" or "scout").
   - Each weapon shows tags such as PRIMARY, STANDARD or RIFLE. Click a section header (Primaries, Secondaries...) to fold it away.
   - Picking what you carry moved to Character Customization in 0.5.5.
 - **Class Select computer** (right side of the tent yard): choose a class and one of its saved loadouts. Each card shows the class's look and loadout name. In camp, the four weapon icons appear on the right.
-- **Character Customization tent:** always edits the class you're playing (switch class at the Class Select computer). A turning 3D trooper shows your changes. Four tabs:
+- **Character Customization tent:** always edits the class you're playing (switch class at the Class Select computer). A turning 3D trooper shows your changes. Five tabs:
   - **Loadout:** pick your primary, secondary, melee weapon, throwable and up to 4 owned perks, then **Save as new loadout**. Saved loadouts keep gear, perks and skin. Mark one as the class's **Default**: AI bots playing that class carry it too. **Stock gear** is the class's starting weapons with no perks.
   - **Skin:** preview, unlock and wear skins.
-  - **Emotes:** choose what goes in each of the 8 slots of your emote wheel.
+  - **Colors:** every class wears its own class colors until you change them. Pick five parts (**primary**, **secondary**, **tertiary**, **accent** and **visor**), then click a color from a **palette** to paint that part. You start with no palettes; each one costs 10 Super Samples and works for every class (colors are set per class). The first palette is **Default**, with 90 colors. You can try locked colors on before you buy. **Use class color** puts one part back, and **Reset all parts** puts back the whole suit.
+  - **Emotes:** choose what goes in each of the 8 slots of your emote wheel, and buy new emotes for 5 Super Samples each.
   - **Phrases:** choose which phrase each of the keys 5 to 9 says.
 - **Lab (Suit Perks):** a full-screen perk grid, split into collapsible categories (Damage, Durability, Ammo, Companions and Utility) with perks in rarity order inside each. Click a perk to see its details, buy levels and equip it. Your 4 equipped perks show as icons along the bottom of the screen; click a slot to select it and click again to unequip.
 - **Round Select computer** (buggy yard): a full-screen grid of snapshots showing what each round looks like in game. Click a round (or use the arrow keys) to preview it in the big 3D view (drag to orbit, mouse wheel to zoom, double-click to reset) along with which bugs to expect. Previewing doesn't change anything: press **START ON ROUND**, hit **Enter** or double-click a round to lock it in as your starting round (1 to 20). The locked round is tagged **START** in the grid. The previews and intel match the map picked at the helipad. The host also sets up AI squadmates and their difficulty. Bots carry the default loadout you set for their class at Character Customization (gear and perks), or stock gear if you haven't set one.
@@ -98,13 +103,13 @@ Each class has its own armour design: the Scout runs light with slim shoulders a
 - **X-Bow (Scout primary):** one explosive bolt at a time. 9 spare bolts. Right click fires a healing bolt at the ally nearest your cursor: it fully heals them, or revives them if they're down. A healing bolt uses up a normal bolt.
 - **ShockBomb (Scout throwable):** carry 3. No blast. It shocks the bug nearest where it lands, then a visible lightning arc jumps from bug to bug every 0.4 s, chaining to every bug within 2.5 m of one it already hit (bugs that walk into range before the next jump get caught too). Every bug it reaches is stunned for 1.5 seconds.
 - **Aegis & Shield (Soldier and Demolitionist melee):** a longer Ion Blade. Hold right click to raise a digital shield that blocks 75% of ranged damage (acid and plasma). You can't swing while it's up.
-- **CP-4a (every class, sidearm):** full-auto pistol. 15 shots that empty fast at 7.9 shots/s, with a quick 0.71 s reload.
+- **CP-4a (every class, sidearm):** full-auto pistol, 17 damage. 15 shots that empty fast at 7.9 shots/s, with a quick 0.71 s reload.
 - **Stick-Nade (every class, throwable):** a stick grenade that sticks to the bug it hits (or the ground), then blows up 2.5 seconds after the throw. The bug it's stuck to takes 50% extra damage.
 - **PAP-4 (Exterminator primary):** pump-action shotgun. Each pump fires 4 pellets of 18 damage (9 at long range) and uses 4 rounds of its 24-round magazine. Every pellet has a 10% chance to **infect** a bug (a green marker floats over it). When an infected bug dies, a **Cyworm** crawls out of it: a little worm turret with 60 health that follows you and fires lasers (30 damage, 8 m range, 3.5 shots/s) for 25 seconds. Up to 6 Cyworms per player.
 - **Splinter Bomb (Demolitionist throwable):** bounces twice, then explodes for 80 damage in a 3 m radius and throws out 4 child bombs that each burst for 50 damage in a 2 m radius.
 - **Slow Cooker (Demolitionist primary):** grenade launcher. Its grenades land and roll on, then explode 2.6 seconds after firing (80 damage in a 3.6 m radius). One that hits a bug before it lands explodes on the spot for 30% more damage. 7 per magazine, 3 shots/s.
 - **PartyBomb (Scout and Demolitionist throwable):** a flashing, noisy disco ball. For 6.5 seconds every bug on the map (except Grophnauts) comes to dance around it instead of attacking, then it explodes for 90 damage in a 2.6 m radius. Carry 2 (Demolitionist 3).
-- **Tomo-Hawks (every class, throwable):** throwing axes that fly 8 m and hit the first bug in their path for 88 damage. Everyone carries 8 (the Demolitionist's extra throwable doesn't apply to them), and 2 come back every round.
+- **Tomo-Hawks (every class, throwable):** throwing axes that fly 8 m and hit the first bug in their path for 100 damage. Everyone carries 6 (the Demolitionist's extra throwable doesn't apply to them), and 2 come back every round.
 - **Da Bunka (Exterminator melee):** a giant hammer with heavy swings (56 damage). Right click jumps toward your cursor (up to 2.7 m) and slams the ground for 84 damage to every bug within 1.8 m. You can't steer once you've jumped, but nothing can hurt you while you're in the air (you're open again for a moment after landing).
 
 Weapons with a right-click action carry the **Special** tag in the Armory and Weapon Shop (Da Bunka has it too). The PAP-4 carries **Pump Action**, **Infect** and **Companion**. Fast-firing magazine guns (KKC, ARS - 1, CP-4a) carry **Full Auto**, and the Stick-Nade carries **Sticky**.
@@ -153,7 +158,7 @@ Perks come in four rarities: **Common, Rare, Epic and Legendary**, shown by the 
   - **Abandoned Outpost:** the overrun Annex 06 research facility, set in a desert canyon. The yard outside has eight areas joined by roads (Landing Pad, Checkpoint, Container Yard, Fuel Depot, Motor Pool, Crew Camp, Relay Station and Solar Field), and the 12 facility rooms each have corridors, side rooms and a landmark in the middle.
   - **Bug Jungle:** rebuilt and bigger in 0.5.5 (292 m across, was 220 m). The Temple Ruins sit in the middle, ringed by 4 clearings, with 10 more on a big outer loop, among them the new Ranger Camp, Firefly Meadow and Boneyard. Every clearing has at least 3 ways out, so there are no dead ends, and the walls are smooth so you don't get stuck on them. Wide lantern-lit main trails run around the loop and from south to north; narrower side trails are shortcuts. Signposts at each trail name the clearing it leads to, and the minimap shows the trails and rivers. There are two rivers with log bridges, ponds, temple ruins, a crashed lander, a hive mound, a waterfall and a colossal root cathedral. Nobody can wade through water, but shots and spit fly right over it. The canopy fades out around your trooper so you never lose sight of the squad. Watch out for **stab plants** on trail bends, by bridges and in dead ends: thorny plants that rear back and stab anyone who gets too close. A red ring warns you just before they strike. The map has its own music.
 - Survive endless rounds of Grophemites. Each round brings more bugs, with a short break between rounds.
-- **Bug samples** drop from kills. Pool them as a squad to open **security gates** and push deeper into the facility, or spend your own to call in resupply.
+- **Bug samples** drop from kills, and disappear if nobody picks them up within 3 rounds. Pool them as a squad to open **security gates** and push deeper into the facility, or spend your own to call in resupply.
 - Pick up a **facility map** to fill in your minimap (Scouts start with it). An Exterminator with the map also sees every bug on it. Anyone with a map sees a called-in resupply crate as a green square.
 - In combat the mouse pointer is a round **crosshair**. It turns red over a bug and fades past your weapon's range. Launchers, the X-Bow and the Zap Gun's charged blast show their flight path and landing spot before you fire. Turn on **Show blast radius** in Settings to also see how big the blast will be.
 - A small **regroup arrow** around your trooper points to the nearest squadmate, with their name and distance, whenever you're split up (every class gets it).
@@ -161,9 +166,11 @@ Perks come in four rarities: **Common, Rare, Epic and Legendary**, shown by the 
 - **Super Samples** are rare purple pickups that come from PlunderBugs and Grophnauts. When anyone in the squad picks one up (bots too), every player gets it, and it's saved straight away.
 - Downed teammates lie on the floor and spectate. They get back up at the end of the round if anyone is still standing.
 - When the last player falls, the game doesn't pause: the bugs keep chewing on the bodies while a **Squad Down** screen plays its own music and shows everyone's stats from the Tab scoreboard, plus what you earned. Press **Enter** to head back to camp. In co-op the host confirming takes everyone back; when all friends have confirmed, a 10 second countdown starts.
-- **Emotes and phrases:** hold **I** to open an 8-slot emote wheel and let go over the one you want (**Dab**, **Thumbs Up** and **Butt Shake**, with claps, to start). Stand still to emote; moving or shooting ends it. Keys **5 to 9** say a phrase in a speech bubble: **Lets Go**, **Thanks**, **Whooo!**, **No** and **Yes**. Friends see both in camp and on missions.
+- **Emotes and phrases:** hold **I** to open an 8-slot emote wheel and let go over the one you want. **Dab**, **Thumbs Up** and **Butt Shake** (with claps) are free; **Slow Clap**, **Hip Dance** and **Macarena** cost 5 Super Samples each. Emotes keep looping until you move or take damage. Shooting and throwing do nothing while you emote. Keys **5 to 9** say a phrase in a speech bubble: **Lets Go**, **Thanks**, **Whooo!**, **No** and **Yes**. Friends see both in camp and on missions.
 
 ### Enemies
+Bugs don't show health numbers. Instead you can see how hurt they are: at 70% health a bug breaks a leg and starts to limp, at 50% a second leg breaks and green blood sprays out and keeps oozing, and at 20% the third leg goes and it leaves a trail of green splats. Each broken leg slows its walk (lunges and pounces stay just as fast). Grophnauts and hatchlings don't get wounds; PlunderBugs and LiteFlies only look hurt (LiteFlies get torn wings).
+
 - **Grophemite:** the standard bug. Blue at the outpost; in Bug Jungle it wears forest camo in shades from leaf green to bark brown.
 - **Hatchlings:** small and fast, they burst out of egg sacs that start growing in empty rooms from round 4.
 - **Kamikazimite** (round 3+): glowing gas sac, rushes you and explodes. Kill it from range.
@@ -195,7 +202,13 @@ Press **4** to spend 50 of **your own** samples on a supply drop (you need to be
 - The host picks the map at the helipad computer, and guests' camps and missions follow.
 
 ### Credits
-The main menu (Play, Settings, Credits, Exit) has a **Credits** screen. Xenowarfare is made by Jodotz (idea, design, direction and prompts) with Claude, Anthropic's AI (code, art, music and sound): the game is built by prompting an AI, and the credits say so openly. It also lists the tools the game is built with and their licenses.
+The main menu (Play, Settings, Credits, Check for updates, Quit) has a **Credits** screen. Xenowarfare is made by Jodotz (idea, design, direction and prompts) with Claude, Anthropic's AI (code, art, music and sound): the game is built by prompting an AI, and the credits say so openly. It also lists the tools the game is built with and their licenses.
+
+### Updates
+Choose **Check for updates** on the main menu, below Credits. The game compares your copy with the newest build in this repository, picks the Windows or Linux files to match your computer, and shows how much there is to download. Only files that changed are downloaded. When you confirm, the game closes, installs the update and opens again. If something goes wrong, your old version is put back. Your saves aren't touched.
+
+- The update button is new in 0.5.7, so download 0.5.7 by hand once. Later versions can be installed from the menu.
+- If you cloned this repository with git, use `git pull` instead.
 
 ### Settings
 Volume, fullscreen, field of view (70 to 150%) and **Show blast radius** (off by default; draws the blast size on the aim preview) from the main menu or the pause menu.
@@ -221,7 +234,7 @@ Volume, fullscreen, field of view (70 to 150%) and **Show blast radius** (off by
 | Pause menu | **Esc** |
 | Confirm on the Squad Down screen and return to camp | **Enter** |
 | Cycle spectated teammate (while down) | **Left mouse button** |
-| Emote wheel (hold, let go over an emote) | **I** |
+| Emote wheel (hold, let go over an emote; it loops until you move or get hurt) | **I** |
 | Phrases (Lets Go, Thanks, Whooo!, No, Yes) | **5 6 7 8 9** |
 
 ### Quick start
@@ -249,6 +262,71 @@ Volume, fullscreen, field of view (70 to 150%) and **Show blast radius** (off by
 ---
 
 ## Changelog
+
+### BETA 0.5.7 (December 2026)
+Everyone in a squad needs the same 0.5.7 build to play together.
+
+**Check for updates**
+- New **Check for updates** button on the main menu, below Credits. It finds the newest build for your system (Windows or Linux), downloads only the files that changed, installs them and restarts the game.
+
+**Trooper Stats**
+- New **Trooper Stats** menu: click your class's face above the loadout pictures in camp.
+- It keeps a lifetime record per class, counted from 0.5.7: bugs killed, assists, downs, games played, time played, most fired weapon (most shots), most used weapon (longest held), kills of every bug type, and kills, shots and time held for each weapon. Kills by tamed bugs, perks and power-ups have their own row.
+- Tabs switch between **All classes** and each class.
+- **Co-op:** right-click a squadmate at camp to open their stats, switch between everyone in the lobby, and press **Compare Squad** for a chart of each stat side by side.
+- Stats are saved on your own PC as you play (every 30 seconds, at the end of a run and when you leave). `/ResetSave` clears them too.
+
+**Bugs**
+- Health numbers no longer float above bugs, Grophnauts included.
+- **Wounded bugs:** you can see how hurt a bug is instead.
+  - At 70% health one leg breaks (a green stump) and the bug limps.
+  - At 50% a second leg breaks, green blood sprays out, and it keeps oozing, more as the bug weakens.
+  - At 20% the third leg breaks and the bug leaves a trail of green splats.
+  - The leg that breaks is on the side the hit came from. Walking speed drops with each broken leg; lunges, pounces and knockback aren't slowed. Tamed bugs limp too.
+  - Not on Grophnauts or hatchlings. PlunderBugs and LiteFlies only look hurt (LiteFlies get torn wings).
+
+**Weapon balance**
+
+| Weapon | Stat | Before | After | Change |
+|---|---|---|---|---|
+| CP-4a | Damage | 15 | 17 | +13.3% |
+| LP3 | Fire rate | 4.8 shots/s | 4.6 shots/s | −4.2% |
+| Tomo-Hawks | Damage | 88 | 100 | +13.6% |
+| Tomo-Hawks | Carried | 8 | 6 | −25% |
+
+These are base (level 0) numbers. With one upgrade level the CP-4a shows 16 → 18 in the Armory.
+
+**Camp**
+- The loadout pictures on the right of the camp screen moved down a little to make room for the Trooper Stats button.
+
+### BETA 0.5.6 (December 2026)
+Everyone in a squad needs the same 0.5.6 build to play together. (This update was planned as 0.5.5.1.)
+
+**Performance**
+- Bug Jungle draws about a tenth of the plant detail each frame, because plants off screen are skipped. The big hitches in Bug Jungle are gone.
+- Bugs and troopers take about half the work to draw, with the same look.
+- Stab plants rest when nobody is near them.
+- The minimap and HUD only redraw the parts that changed.
+
+**Samples**
+- Samples nobody picks up now disappear after 3 rounds (one dropped in round 5 is gone when round 8 starts). Super Samples never disappear.
+
+**Fixes**
+- Fixed a crash that sometimes happened while closing the game.
+
+**Suit colors**
+- New **Colors** tab in the Character Customization tent, in the style of Warframe's color picker. Paint five parts of your suit: **primary**, **secondary**, **tertiary**, **accent** and **visor**.
+- Colors come from **palettes**. You start with none and wear your class colors; a palette costs **10 Super Samples** and unlocks its colors for every class. The first one is **Default** (90 colors), with more to come.
+- Locked colors can be tried on before you buy. Friends see your colors in co-op. Guerilla Warrior camouflage is drawn from your primary and secondary colors.
+- Fixed: shoulder pads were blue on every class the first time a trooper appeared.
+
+**Emotes**
+- 3 new emotes for **5 Super Samples** each: **Slow Clap**, **Hip Dance** and **Macarena**. Buy them in the Emotes tab; one purchase covers every class.
+- Emotes now loop until you **move** or **take damage**. Shooting and throwing are ignored while you emote, instead of ending it.
+- Friends who join while you're emoting see the emote too.
+
+**Bot test command** (development builds only)
+- `/RunBotLobby` no longer deploys straight away. The bot takes over your trooper at camp, walks to the buggy and drives out to start the run. It only brings the bots you've added, never extra ones.
 
 ### BETA 0.5.5 (December 2026)
 Everyone in a squad needs the same 0.5.5 build to play together.
