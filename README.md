@@ -2,7 +2,7 @@
   <img src="XenoWarfare.ico" width="128" alt="Xenowarfare icon">
 </p>
 
-# Xenowarfare BETA version 0.5.7.3
+# Xenowarfare BETA version 0.5.7.4
 
 A top-down co-op shooter about a squad of armoured troopers holding the line against waves of Grophemites, an alien bug swarm that has overrun the Annex 06 research facility. Play solo with AI squadmates or team up online with up to 3 friends.
 
@@ -59,7 +59,7 @@ The camp card shows your three currencies: **credits** (cyan), **samples** and *
   - **Emotes:** choose what goes in each of the 8 slots of your emote wheel, and buy new emotes for 5 Super Samples each.
   - **Phrases:** choose which phrase each of the keys 5 to 9 says.
 - **Lab (Suit Perks):** a full-screen perk grid, split into collapsible categories (Damage, Durability, Ammo, Companions and Utility) with perks in rarity order inside each. Click a perk to see its details, buy levels and equip it. Your 4 equipped perks show as icons along the bottom of the screen; click a slot to select it and click again to unequip.
-- **Round Select computer** (buggy yard): a full-screen grid of snapshots showing what each round looks like in game. Click a round (or use the arrow keys) to preview it in the big 3D view (drag to orbit, mouse wheel to zoom, double-click to reset) along with which bugs to expect. Previewing doesn't change anything: press **START ON ROUND**, hit **Enter** or double-click a round to lock it in as your starting round (1 to 20). The locked round is tagged **START** in the grid. The previews and intel match the map picked at the helipad. The host also sets up AI squadmates and their difficulty. Bots carry the default loadout you set for their class at Character Customization (gear and perks), or stock gear if you haven't set one.
+- **Round Select computer** (buggy yard): a full-screen grid of snapshots showing what each round looks like in game. Click a round (or use the arrow keys) to preview it in the big 3D view (drag to orbit, mouse wheel to zoom, double-click to reset) along with which bugs to expect. Previewing doesn't change anything: press **START ON ROUND**, hit **Enter** or double-click a round to lock it in as your starting round (1 to 20). The locked round is tagged **START** in the grid. The previews and intel match the map picked at the helipad. The host also sets up AI squadmates and their difficulty (Easy, Medium or Hard; new bots start on Medium). Bots carry the default loadout you set for their class at Character Customization (gear and perks), or stock gear if you haven't set one.
 - **Map Select computer** (helipad): press **E** to switch the next mission between **Abandoned Outpost** and **Bug Jungle**. The camp changes to match: picking Bug Jungle turns all three yards into jungle clearings. In co-op the host picks and everyone follows.
 - **TRADE SAMPLES:** the button under the camp card opens the exchange, which shows each trade with currency icons: what you give, an arrow, and what you get. Sell samples (10 credits each) or Super Samples (250 credits each), or buy either with credits at a 15% loss (10 samples cost 118 credits, 1 Super Sample costs 295).
 - **Deployment Buggy:** board the buggy to head out. In co-op the host drives and everyone else rides along.
@@ -161,6 +161,9 @@ Perks come in four rarities: **Common, Rare, Epic and Legendary**, shown by the 
 - **Bug samples** drop from kills, and disappear if nobody picks them up within 3 rounds. Pool them as a squad to open **security gates** and push deeper into the facility, or spend your own to call in resupply.
 - Pick up a **facility map** to fill in your minimap (Scouts start with it). An Exterminator with the map also sees every bug on it. Anyone with a map sees a called-in resupply crate as a green square.
 - In combat the mouse pointer is a round **crosshair**. It turns red over a bug and fades past your weapon's range. Launchers, the X-Bow and the Zap Gun's charged blast show their flight path and landing spot before you fire. Turn on **Show blast radius** in Settings to also see how big the blast will be.
+- **Danger markers:** middle click a bug to warn the squad. It gets a red warning sign on every player's minimap, a "!" over its head and a ping sound. Each player has one mark at a time; it lasts until the bug dies, you mark another, or you middle click it again. Squadmates without a facility map still see the "!" and hear the ping. Bots react to marks too, solo and in co-op.
+- **Gunfire pulses** ripple out on the minimap from whoever is shooting: yellow for you, blue for the squad and green for companions. Melee and grenades don't make them.
+- Companions (turrets, Cyworms and tamed bugs) are **green circles** on the minimap. Bot squadmates stay blue.
 - A small **regroup arrow** around your trooper points to the nearest squadmate, with their name and distance, whenever you're split up (every class gets it).
 - When the squad goes down, the samples you're carrying are saved to your **sample balance**. Spend them on Suit Perks, or trade them for credits at camp.
 - **Super Samples** are rare purple pickups that come from PlunderBugs and Grophnauts. When anyone in the squad picks one up (bots too), every player gets it, and it's saved straight away.
@@ -231,6 +234,7 @@ The pause menu (Esc) keeps the quick settings: volume, fullscreen, field of view
 | Aim | **Mouse** |
 | Fire / attack (hold to charge the Zap Gun) | **Left mouse button** |
 | Special: detonate sticky charges, X-Bow healing bolt, raise the Aegis shield (hold), Da Bunka ground slam | **Right mouse button** |
+| Mark a bug as a danger (click it again to clear) | **Middle mouse button** |
 | Sprint | **Shift** (uses stamina) |
 | Reload | **R** |
 | Throw grenade | **G** |
@@ -264,6 +268,33 @@ The pause menu (Esc) keeps the quick settings: volume, fullscreen, field of view
 - Lost your squad? Follow the regroup arrow.
 - Your crosshair turns red over a bug and fades out past your weapon's range. With launchers and the X-Bow, the aim preview shows exactly where the shot will land.
 - Rumour has it the Abandoned Outpost hides more than bugs. Bring every class along and keep your eyes open.
+- Bring a Scout to find samples and power-ups, and an Exterminator to see where the bugs are coming from.
+- The PAP-4 hits hardest within 3 m. Infect a few bugs early and the Cyworms will carry the fight for you.
+
+---
+
+## Changelog
+
+### BETA 0.5.7.4 (December 2026)
+Minimap and bot update. Everyone in a squad needs the same 0.5.7.4 build to play together.
+
+**Danger markers** (solo and co-op)
+- Middle click a bug to mark it as a danger, say a Grophnaut or a PlunderBug. It gets a red warning sign on every player's minimap, a "!" over its head and a ping sound.
+- One mark per player. It lasts until the bug dies, you mark another, or you middle click it again.
+- Players without a facility map still see the "!" and hear the ping.
+- Bots check their health when a bug is marked. They go in on a Grophnaut at 60% health or more, a Tiger Grophemite at 45%, a regular bug at 25% and a PlunderBug at 15%. Below that they back away from it, but keep shooting.
+
+**Minimap**
+- Gunfire pulses out on the minimap from the shooter: yellow for you, blue for the squad, green for companions. Not for melee or grenades.
+- Companions (turrets, Cyworms and tamed bugs) are green circles. Bot squadmates stay blue.
+
+**Smarter bots**
+- Bot difficulties moved up a step: the old Easy is gone, the old Normal is now **Easy**, the old Hard is now **Medium**, and there's a new, smarter **Hard**. New bots start on Medium.
+- Hard bots shoot the most urgent bug first, back away from bites and blasts, and sidestep acid and charges. They switch guns instead of standing still to reload, throw grenades into crowds, and help squadmates in trouble, healing and reviving with the X-Bow.
+- The development-only `/RunBotLobby` command now takes `easy`, `medium` or `hard` (`normal` still works and means Medium).
+
+**Fixes**
+- Fixed a rare turret error.
 
 ### BETA 0.5.7.3 (December 2026)
 Settings update.
@@ -291,12 +322,6 @@ A small update, and the first one to try out **Check for updates** in the main m
 
 **Emotes**
 - **Butt Shake** is rebuilt: the trooper bends right over, face down, and keeps the butt jiggling with a new cheek-clap sound.
-- Bring a Scout to find samples and power-ups, and an Exterminator to see where the bugs are coming from.
-- The PAP-4 hits hardest within 3 m. Infect a few bugs early and the Cyworms will carry the fight for you.
-
----
-
-## Changelog
 
 ### BETA 0.5.7 (December 2026)
 Everyone in a squad needs the same 0.5.7 build to play together.
