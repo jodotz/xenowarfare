@@ -2,7 +2,7 @@
   <img src="XenoWarfare.ico" width="128" alt="Xenowarfare icon">
 </p>
 
-# Xenowarfare BETA version 0.5.7.1
+# Xenowarfare BETA version 0.5.7.2
 
 A top-down co-op shooter about a squad of armoured troopers holding the line against waves of Grophemites, an alien bug swarm that has overrun the Annex 06 research facility. Play solo with AI squadmates or team up online with up to 3 friends.
 
@@ -205,10 +205,11 @@ Press **4** to spend 50 of **your own** samples on a supply drop (you need to be
 The main menu (Play, Settings, Credits, Check for updates, Quit) has a **Credits** screen. Xenowarfare is made by Jodotz (idea, design, direction and prompts) with Claude, Anthropic's AI (code, art, music and sound): the game is built by prompting an AI, and the credits say so openly. It also lists the tools the game is built with and their licenses.
 
 ### Updates
-Choose **Check for updates** on the main menu, below Credits. The game compares your copy with the newest build in this repository, picks the Windows or Linux files to match your computer, and shows how much there is to download. Only files that changed are downloaded. When you confirm, the game closes, installs the update and opens again. If something goes wrong, your old version is put back. Your saves aren't touched.
+Choose **Check for updates** on the main menu, below Credits. The game compares your copy with the newest build in this repository, picks the Windows or Linux files to match your computer, and shows the download size along with the game's size now and after the update, so you can see that most of the download replaces files you already have. Only files that changed are downloaded. When you confirm, the game closes, installs the update and opens again. If something goes wrong, your old version is put back. Your saves aren't touched.
 
 - The update button is new in 0.5.7, so download 0.5.7 by hand once. Later versions can be installed from the menu.
-- If you cloned this repository with git, use `git pull` instead.
+- Copies cloned from this repository with git can use the button too, from 0.5.7.2 on. It leaves the git data alone. Afterwards git sees the updated files as local changes, so discard them (for example `git checkout -- .`) before your next `git pull`.
+- A git copy on 0.5.7 or 0.5.7.1 needs one more `git pull` to reach 0.5.7.2, because those versions won't update a git folder.
 
 ### Settings
 Volume, fullscreen, field of view (70 to 150%) and **Show blast radius** (off by default; draws the blast size on the aim preview) from the main menu or the pause menu.
@@ -256,6 +257,13 @@ Volume, fullscreen, field of view (70 to 150%) and **Show blast radius** (off by
 - Lost your squad? Follow the regroup arrow.
 - Your crosshair turns red over a bug and fades out past your weapon's range. With launchers and the X-Bow, the aim preview shows exactly where the shot will land.
 - Rumour has it the Abandoned Outpost hides more than bugs. Bring every class along and keep your eyes open.
+
+### BETA 0.5.7.2 (December 2026)
+Updater update.
+
+**Check for updates**
+- Now works in a copy cloned with git too, and leaves the git data alone. Git copies on 0.5.7 or 0.5.7.1 need one last `git pull` to get here. After updating with the button, git sees the new files as local changes and `git pull` refuses until you discard them.
+- Before downloading, it shows the download size and the game's size before and after, for example: "Download: 14.7 MB (2 files). Most of that replaces files you already have. Game size: 157.9 MB now, 156.6 MB after (-1.3 MB)."
 
 ### BETA 0.5.7.1 (December 2026)
 A small update, and the first one to try out **Check for updates** in the main menu. Everyone in a squad needs the same 0.5.7.1 build to play together.
