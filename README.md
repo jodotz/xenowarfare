@@ -2,7 +2,7 @@
   <img src="XenoWarfare.ico" width="128" alt="Xenowarfare icon">
 </p>
 
-# Xenowarfare BETA version 0.5.7.2
+# Xenowarfare BETA version 0.5.7.3
 
 A top-down co-op shooter about a squad of armoured troopers holding the line against waves of Grophemites, an alien bug swarm that has overrun the Annex 06 research facility. Play solo with AI squadmates or team up online with up to 3 friends.
 
@@ -212,7 +212,14 @@ Choose **Check for updates** on the main menu, below Credits. The game compares 
 - A git copy on 0.5.7 or 0.5.7.1 needs one more `git pull` to reach 0.5.7.2, because those versions won't update a git folder.
 
 ### Settings
-Volume, fullscreen, field of view (70 to 150%) and **Show blast radius** (off by default; draws the blast size on the aim preview) from the main menu or the pause menu.
+**Settings** on the main menu has everything, in four groups. Changes show right away behind the menu and are saved.
+
+- **Display:** windowed, borderless or exclusive fullscreen, resolution, VSync, an FPS limit from 30 to 240 or unlimited, and an FPS counter. In fullscreen a lower resolution only softens the 3D world; menus and text stay sharp.
+- **Graphics:** a **Quality** preset from Very low to Ultra, or set render scale, upscaling, anti-aliasing, shadows, ground plants, map lights and glow one by one. High is the default and is how the game has always looked. Lower settings can help on slower computers.
+- **Audio:** master volume and music volume.
+- **Game:** field of view (70 to 150%) and **Show blast radius** (off by default; draws the blast size on the aim preview).
+
+The pause menu (Esc) keeps the quick settings: volume, fullscreen, field of view and Show blast radius.
 
 ---
 
@@ -257,6 +264,16 @@ Volume, fullscreen, field of view (70 to 150%) and **Show blast radius** (off by
 - Lost your squad? Follow the regroup arrow.
 - Your crosshair turns red over a bug and fades out past your weapon's range. With launchers and the X-Bow, the aim preview shows exactly where the shot will land.
 - Rumour has it the Abandoned Outpost hides more than bugs. Bring every class along and keep your eyes open.
+
+### BETA 0.5.7.3 (December 2026)
+Settings update.
+
+**Settings menu**
+- **Settings** on the main menu is now a full settings menu with Display, Graphics, Audio and Game groups. The pause menu keeps its quick settings as before.
+- **Display:** windowed, borderless or exclusive fullscreen, resolution, VSync, FPS limit (30 to 240, or unlimited) and an FPS counter.
+- **Graphics:** a Quality preset from Very low to Ultra, plus render scale, upscaling, anti-aliasing, shadows, ground plants, map lights and glow on their own. High is the default and matches how the game looked before, so nothing changes unless you change it.
+- **Audio:** new music volume next to master volume.
+- Changes show right away behind the menu and are saved. In fullscreen, a lower resolution only softens the 3D world, so menus and text stay sharp.
 
 ### BETA 0.5.7.2 (December 2026)
 Updater update.
