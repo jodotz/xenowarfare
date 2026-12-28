@@ -2,7 +2,7 @@
   <img src="XenoWarfare.ico" width="128" alt="Xenowarfare icon">
 </p>
 
-# Xenowarfare BETA version 0.5.7
+# Xenowarfare BETA version 0.5.7.1
 
 A top-down co-op shooter about a squad of armoured troopers holding the line against waves of Grophemites, an alien bug swarm that has overrun the Annex 06 research facility. Play solo with AI squadmates or team up online with up to 3 friends.
 
@@ -44,7 +44,7 @@ Camp is your hub between missions. It's three fenced yards joined by wide paths 
 
 The camp card shows your three currencies: **credits** (cyan), **samples** and **Super Samples** (purple).
 
-- **Trooper Stats:** click your class's face above the loadout pictures on the right of the camp screen. It shows your lifetime record from 0.5.7 on: bugs killed, assists, downs, games played and time played, your most fired and most used weapon, kills of every bug type, and kills, shots and time held for every weapon. Switch between **All classes** and each class with the tabs at the top. In co-op you can right-click a squadmate at camp to see their stats, switch between players, and use **Compare Squad** for a bar chart of every stat side by side.
+- **Trooper Stats:** click your class's face above the loadout pictures on the right of the camp screen. It shows your lifetime record from 0.5.7 on: bugs killed, assists, downs, games played, highest round, rounds survived and time played, your most fired and most used weapon, kills of every bug type, and kills, shots and time held for every weapon. Switch between **All classes** and each class with the tabs at the top. In co-op you can right-click a squadmate at camp to see their stats, switch between players, and use **Compare Squad** for a bar chart of every stat side by side.
 
 - **Weapons tent (Armory):** two tabs.
   - **Armory tab:** browse the weapons you own (primaries, secondaries, melee and throwables) with a 3D preview, a **Description** tab (shown first) that explains what the weapon does, a **Stats** tab with full stats, and coloured dots showing which classes can use it. **Class only** hides weapons your current class can't carry. Upgrade weapons with credits (each level adds +5% of the base damage, up to level 15 for +75%) and use **Compare weapon** to see two weapons' stats side by side. Hold **Ctrl** to see base (level 0) stats.
@@ -166,7 +166,7 @@ Perks come in four rarities: **Common, Rare, Epic and Legendary**, shown by the 
 - **Super Samples** are rare purple pickups that come from PlunderBugs and Grophnauts. When anyone in the squad picks one up (bots too), every player gets it, and it's saved straight away.
 - Downed teammates lie on the floor and spectate. They get back up at the end of the round if anyone is still standing.
 - When the last player falls, the game doesn't pause: the bugs keep chewing on the bodies while a **Squad Down** screen plays its own music and shows everyone's stats from the Tab scoreboard, plus what you earned. Press **Enter** to head back to camp. In co-op the host confirming takes everyone back; when all friends have confirmed, a 10 second countdown starts.
-- **Emotes and phrases:** hold **I** to open an 8-slot emote wheel and let go over the one you want. **Dab**, **Thumbs Up** and **Butt Shake** (with claps) are free; **Slow Clap**, **Hip Dance** and **Macarena** cost 5 Super Samples each. Emotes keep looping until you move or take damage. Shooting and throwing do nothing while you emote. Keys **5 to 9** say a phrase in a speech bubble: **Lets Go**, **Thanks**, **Whooo!**, **No** and **Yes**. Friends see both in camp and on missions.
+- **Emotes and phrases:** hold **I** to open an 8-slot emote wheel and let go over the one you want. **Dab**, **Thumbs Up** and **Butt Shake** (bent right over, with cheek claps) are free; **Slow Clap**, **Hip Dance** and **Macarena** cost 5 Super Samples each. Emotes keep looping until you move or take damage. Shooting and throwing do nothing while you emote. Keys **5 to 9** say a phrase in a speech bubble: **Lets Go**, **Thanks**, **Whooo!**, **No** and **Yes**. Friends see both in camp and on missions.
 
 ### Enemies
 Bugs don't show health numbers. Instead you can see how hurt they are: at 70% health a bug breaks a leg and starts to limp, at 50% a second leg breaks and green blood sprays out and keeps oozing, and at 20% the third leg goes and it leaves a trail of green splats. Each broken leg slows its walk (lunges and pounces stay just as fast). Grophnauts and hatchlings don't get wounds; PlunderBugs and LiteFlies only look hurt (LiteFlies get torn wings).
@@ -256,6 +256,16 @@ Volume, fullscreen, field of view (70 to 150%) and **Show blast radius** (off by
 - Lost your squad? Follow the regroup arrow.
 - Your crosshair turns red over a bug and fades out past your weapon's range. With launchers and the X-Bow, the aim preview shows exactly where the shot will land.
 - Rumour has it the Abandoned Outpost hides more than bugs. Bring every class along and keep your eyes open.
+
+### BETA 0.5.7.1 (December 2026)
+A small update, and the first one to try out **Check for updates** in the main menu. Everyone in a squad needs the same 0.5.7.1 build to play together.
+
+**Trooper Stats**
+- Two new stats, per class and for all classes: **Highest round** (the highest round you've reached) and **Rounds survived** (every round you've finished). Both show up in **Compare Squad** charts too.
+- They start at 0, because 0.5.7 didn't record them. Everything else you've already earned stays.
+
+**Emotes**
+- **Butt Shake** is rebuilt: the trooper bends right over, face down, and keeps the butt jiggling with a new cheek-clap sound.
 - Bring a Scout to find samples and power-ups, and an Exterminator to see where the bugs are coming from.
 - The PAP-4 hits hardest within 3 m. Infect a few bugs early and the Cyworms will carry the fight for you.
 
