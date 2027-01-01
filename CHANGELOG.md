@@ -2,7 +2,46 @@
 
 [Back to the README](README.md)
 
-Every update, newest first.
+## BETA 0.5.7.6
+
+- The host chooses difficulty at the buggy yard in place of Round Select. Easy grows ordinary bug HP by 10% through round 30, Medium by 10% through round 40 and Hard by 15% through round 50. All missions begin at round 1.
+- Fixed entrance paving and co-op aim corrections at the Outpost. Moving the cursor over cliffs keeps terrain opaque.
+- Added Rock Paper Scissors and Air Thrust. Match builds for co-op.
+- Bugs use editable resources and fixed attack damage and speed across rounds. See [Bug Stats](BUG_STATS.md) for every breed and [Weapon Stats](WEAPON_STATS.md) for gear.
+- Grophnaut gains 20% HP each boss wave, starting at 1,250 on round 10, then 1,500 and 1,800.
+
+| Stat | Before | After | Change |
+|---|---:|---:|---:|
+| Grophemite round 1 HP | 80 | 32 | −60% |
+| Grophemite round 20 HP (Easy) | 201 | 196 | −2.5% |
+| Hatchling base HP | 12 | 11 | −8.3% |
+| Kamikazimite base HP | 12 | 20 | +66.7% |
+| Spitter / Weaver base HP | 14 | 24 | +71.4% |
+| Shell Head base HP | 21 | 36 | +71.4% |
+| LiteFly base HP | 25 | 40 | +60% |
+| Tiger base HP | 24 | 40 | +66.7% |
+| Grophnaut base HP | 1,150 | 1,250 | +8.7% |
+| Grophnaut death radius | 4.6 m | 5 m | +8.7% |
+| Weaver range | 15.5 m | 15 m | −3.2% |
+| Grophnaut charge / Grophborg lightning | 46 | 54 | +17.4% |
+| Grophnaut death blast | 59 | 72 | +22.0% |
+| Adult bite, round 1 | 14 | 32 | +128.6% |
+| Tiger pounce speed | 17 m/s | 18.7 m/s | +10% |
+| Kamikazimite blast damage | 55 | 60 | +9.1% |
+| Kamikazimite speed | 6.62 m/s | 6.50 m/s | −1.8% |
+| Hatchling bite damage | 23 | 22 | −4.3% |
+| Hatchling speed | 6.99 m/s | 7.25 m/s | +3.7% |
+| Spitter / Weaver acid damage | 22 | 20 | −9.1% |
+| Spitter / Weaver speed | 5.62 m/s | 5.50 m/s | −2.1% |
+| Shell Head speed | 5.93 m/s | 5.85 m/s | −1.3% |
+| Shell Head stuck time | 4.4 s | 3.872 s | −12% |
+| Tiger pounce damage | 45 | 48 | +6.7% |
+| Tiger running speed | 6.87 m/s | 6.95 m/s | +1.2% |
+| PlunderBug appearance chance | 10% | 5% | −50% |
+| PlunderBug speed | 2.6 m/s | 2.5 m/s | −3.8% |
+| LiteFly speed | 7.18 m/s | 7.30 m/s | +1.7% |
+
+Melee damage increased by 66.67% and throwable damage by 26%, rounded up. Tomo-Hawks range increased from 8 to 9.5 m (+18.8%).
 
 ## BETA 0.5.7.5 (December 2026)
 Fixes, balance, a new bug and rebindable controls. Everyone in a squad needs the same 0.5.7.5 build to play together.
