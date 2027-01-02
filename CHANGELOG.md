@@ -2,6 +2,87 @@
 
 [Back to the README](README.md)
 
+## BETA 0.5.8
+
+### Playtest changes
+
+- Max Ammo fills reserves and grenades. Loaded rounds and reload progress carry through the pickup.
+- Round-end revives bring downed troopers and bots back at 20% HP, down from 100% (−80%).
+- Trooper Stats now has a class dropdown, total samples collected and a single-mission pickup record. These counters start at zero on older saves. Squadmates need matching builds for co-op.
+- Map Select scrolls through destinations and shows each map’s spawn list. Fixed garbled symbols in the ammo display, camp and stats.
+
+### Camp and squad UI
+
+- Map Select now previews each map in 3D, with a bug roster and first appearance rounds. The host confirms the next destination. Guests can browse.
+- Rank emblems frame the Stats portrait, float above players at camp and appear beside mission squad names. Each level changes the emblem. Career opens with the badge, EXP, kills, rounds survived and highest round.
+- Moved Trade Samples below the rank display. Armory cards now fit all 20 upgrades on one row.
+
+### Career
+
+- Trooper level now runs from 1 to 999. Your badge and EXP appear at camp, in Trooper Stats and on the results screen. [Career progression](README.md#career-progression) lists the rewards and badges.
+- Returning troopers automatically receive credit once for their saved kills and rounds survived. Use the same build across your squad.
+
+### Suit perks and emotes
+
+- **Blunderbuss** (Common) adds 20% shotgun damage and 5% fire rate per level. **Overheating** (Common) adds a 4% chance per level to ignite a target for 16 damage per second for 3 seconds on an Energy hit.
+- Rock Paper Scissors shows a countdown and plays against a random hand after 10 seconds alone. Hand choices and results pop up in speech bubbles.
+- Adjusted the Macarena and Air Thrust arm poses. Air Thrust uses the trooper’s “Whooo!” callout.
+
+### Weapon balance
+
+Weapons now reach level 20, up from 15 (+33.3%). The maximum damage bonus rises from +75% to +100% (+25 percentage points). Cinder Thrower burn scales from 4 to 8 damage per second (+100%) at level 20. See [Weapon Stats](WEAPON_STATS.md) for base values.
+
+| Weapon | Stat | Before | After | Change |
+|---|---|---:|---:|---:|
+| MSG | base damage | 78 | 75 | -3.8% |
+| MSG | falloff damage | 40 | 65 | +62.5% |
+| MSG | reload time | 0.8 s | 0.7 s | -12.5% |
+| MSG | empty reload time | 1.67 s | 2.1 s | +25.7% |
+| Log&Launcher | base damage | 72 | 70 | -2.8% |
+| Log&Launcher | fire rate | 2.9/s | 3.3/s | +13.8% |
+| Sticky Launcher | base damage | 80 | 84 | +5.0% |
+| SBS-1 | base damage | 71 | 75 | +5.6% |
+| SBS-1 | falloff damage | 27 | 42 | +55.6% |
+| SBS-1 | range | 6 m | 7.5 m | +25.0% |
+| KKC | base damage | 16 | 18 | +12.5% |
+| KKC | falloff damage | 9 | 12 | +33.3% |
+| ARS - 1 | base damage | 22 | 26 | +18.2% |
+| ARS - 1 | falloff damage | 16 | 20 | +25.0% |
+| Slow Cooker | base damage | 82 | 80 | -2.4% |
+| Slow Cooker | fire rate | 3/s | 2.95/s | -1.7% |
+| Cryothrower | base damage | 7 | 8 | +14.3% |
+| Cryothrower | freeze damage | 50 | 63 | +26.0% |
+| Cryothrower | fire rate | 4/s | 5/s | +25.0% |
+| Cryothrower | range | 5.5 m | 6 m | +9.1% |
+| Cryothrower | falloff start | 5.5 m | 6 m | +9.1% |
+| Cryothrower | magazine size | 40 | 35 | -12.5% |
+| Cryothrower | starting reserve | 160 | 140 | -12.5% |
+| X-Bow | base damage | 51 | 70 | +37.3% |
+| X-Bow | explosion damage | 79 | 110 | +39.2% |
+| X-Bow | blast radius | 1.6 m | 2.2 m | +37.5% |
+| X-Bow | reload time | 1.1 s | 2.2 s | +100.0% |
+| Zap Gun | base damage | 18 | 19 | +5.6% |
+| Zap Gun | charge damage | 92 | 95 | +3.3% |
+| Service Pistol | base damage | 26 | 34 | +30.8% |
+| Service Pistol | falloff damage | 24 | 27 | +12.5% |
+| Courier Pistol | fire rate | 4.5/s | 5.4/s | +20.0% |
+| Courier Pistol | magazine size | 10 | 12 | +20.0% |
+| Courier Pistol | starting reserve | 60 | 72 | +20.0% |
+| LP3 | base damage | 21 | 22 | +4.8% |
+| LP3 | fire rate | 4.6/s | 4.8/s | +4.3% |
+| Little Beppy | base damage | 15 | 16 | +6.7% |
+| Little Beppy | turret ammo | 100 | 80 | -20.0% |
+| Blast Grenade | blast radius | 3.5 m | 4 m | +14.3% |
+| Stick-Nade | base damage | 101 | 100 | -1.0% |
+| Stick-Nade | stick damage | 8 | 10 | +25.0% |
+| Stick-Nade | blast radius | 2.5 m | 3 m | +20.0% |
+| PartyBomb | base damage | 114 | 105 | -7.9% |
+| Splinter Bomb | base damage | 101 | 95 | -5.9% |
+| Splinter Bomb | child damage | 63 | 70 | +11.1% |
+| Molotov | base damage | 90 | 80 | -11.1% |
+| ShockBomb | base damage | 87 | 90 | +3.4% |
+| Cryo Bomb | base damage | 9 | 10 | +11.1% |
+
 ## BETA 0.5.7.6
 
 - The host chooses difficulty at the buggy yard in place of Round Select. Easy grows ordinary bug HP by 10% through round 30, Medium by 10% through round 40 and Hard by 15% through round 50. All missions begin at round 1.

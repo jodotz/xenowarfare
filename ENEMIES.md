@@ -1,4 +1,4 @@
-# Enemies — Xenowarfare 0.5.7.6
+# Enemies — Xenowarfare 0.5.8
 
 [Back to README](README.md) · [Bug Stats](BUG_STATS.md) for health by round, damage and speed
 

@@ -1,4 +1,4 @@
-# Suit Perks — Xenowarfare 0.5.7.6
+# Suit Perks — Xenowarfare 0.5.8
 
 [Back to README](README.md)
 
@@ -15,6 +15,8 @@ Perks come in four rarities: **Common, Rare, Epic and Legendary**, shown by the 
 | Primary Extended Mag | Common | +15% primary magazine size |
 | Secondary Extended Mag | Common | +15% secondary magazine size, and +15% ammo for each Little Beppy turret you deploy |
 | Last Stand | Common | At 25% integrity or lower: +10% damage and move speed |
+| Blunderbuss | Common | +20% damage and +5% fire rate for all shotguns |
+| Overheating | Common | +4% chance per Energy hit to burn for 16 damage per second for 3 seconds |
 | Gunslinger | Common | +20% damage with Standard primaries and secondaries |
 | Pistol Mastery | Common | +25% damage with pistols (stacks with Gunslinger) |
 | Fast Hands | Common | Reload 15% faster |

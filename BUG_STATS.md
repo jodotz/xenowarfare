@@ -1,4 +1,4 @@
-# Bug Stats â€” Xenowarfare 0.5.7.6
+# Bug Stats â€” Xenowarfare 0.5.8
 
 [Back to README](README.md) Â· [Weapon Stats](WEAPON_STATS.md) Â· [Changelog](CHANGELOG.md)
 

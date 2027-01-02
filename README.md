@@ -2,7 +2,7 @@
   <img src="XenoWarfare.ico" width="128" alt="Xenowarfare icon">
 </p>
 
-# Xenowarfare BETA version 0.5.7.6
+# Xenowarfare BETA version 0.5.8
 
 [Suit Perks](SUIT_PERKS.md) · [Enemies](ENEMIES.md) · [Bug Stats](BUG_STATS.md) · [Weapon Stats](WEAPON_STATS.md) · [Changelog](CHANGELOG.md)
 
@@ -36,10 +36,10 @@ Camp is your hub between missions. It's three fenced yards joined by wide paths 
 
 The camp card shows your three currencies: **credits** (cyan), **samples** and **Super Samples** (purple).
 
-- **Trooper Stats:** click your class's face above the loadout pictures on the right of the camp screen. It shows your lifetime record across missions: bugs killed, assists, downs, games played, highest round, rounds survived and time played, your most fired and most used weapon, kills of every bug type, and kills, shots and time held for every weapon. Switch between **All classes** and each class with the tabs at the top. In co-op you can right-click a squadmate at camp to see their stats, switch between players, and use **Compare Squad** for a bar chart of every stat side by side.
+- **Trooper Stats:** click your class's face above the loadout pictures on the right of the camp screen. It shows your lifetime record across missions: bugs killed, assists, downs, games played, highest round, rounds survived and time played, your most fired and most used weapon, kills of every bug type, and kills, shots and time held for every weapon. Choose **All Classes** for combined totals or use **Individual Class** to filter the record. **Samples collected** counts every regular sample you picked up, including samples you spent. **Best in one game** is your highest pickup count in a single mission. These counters start with your first run on this build. In co-op you can right-click a squadmate at camp to see their stats, switch between players, and use **Compare Squad** for a bar chart of every stat side by side.
 
 - **Weapons tent (Armory):** two tabs.
-  - **Armory tab:** browse the weapons you own (primaries, secondaries, melee and throwables) with a 3D preview, a **Description** tab (shown first) that explains what the weapon does, a **Stats** tab with full stats, and coloured dots showing which classes can use it. **Class only** hides weapons your current class can't carry. Upgrade weapons with credits (each level adds +5% of the base damage, up to level 15 for +75%) and use **Compare weapon** to see two weapons' stats side by side. Hold **Ctrl** to see base (level 0) stats.
+  - **Armory tab:** browse the weapons you own (primaries, secondaries, melee and throwables) with a 3D preview, a **Description** tab (shown first) that explains what the weapon does, a **Stats** tab with full stats, and coloured dots showing which classes can use it. **Class only** hides weapons your current class can't carry. Upgrade weapons with credits (each level adds +5% of the base damage, up to level 20 for +100%) and use **Compare weapon** to see two weapons' stats side by side. Hold **Ctrl** to see base (level 0) stats.
   - **Weapon Shop tab:** you start with the stock weapons. Everything else is bought here with credits, then shows up in the Armory and the loadout pickers. Use the search bar to filter by tag (for example "elemental", "rifle" or "scout").
   - Each weapon shows tags such as PRIMARY, STANDARD or RIFLE. Click a section header (Primaries, Secondaries...) to fold it away.
 
@@ -52,10 +52,28 @@ The camp card shows your three currencies: **credits** (cyan), **samples** and *
   - **Phrases:** choose which phrase each of the keys 5 to 9 says.
 - **[Lab (Suit Perks)](SUIT_PERKS.md)** — a full-screen perk grid, split into collapsible categories (Damage, Durability, Ammo, Companions and Utility) with perks in rarity order inside each. Click a perk to see its details, buy levels and equip it. Your 4 equipped perks show as icons along the bottom of the screen; click a slot to select it and click again to unequip.
 - **Difficulty computer** (buggy yard) — The host chooses Easy, Medium or Hard for the squad. The host also sets up AI squadmates and their difficulty (Easy, Medium or Hard; new bots start on Medium). Bots carry the default loadout you set for their class at Character Customization (gear and perks), or stock gear if you haven't set one.
-- **Map Select computer** (helipad): press **E** to switch the next mission between **Abandoned Outpost** and **Bug Jungle**. The camp changes to match: picking Bug Jungle turns all three yards into jungle clearings. In co-op the host picks and everyone follows.
+- **Map Select computer** (helipad): press **E** to browse maps. Click a destination to see its terrain and bugs. Drag to orbit, scroll to zoom and double-click to reset. The roster shows the first round each bug can appear. Cyan names vary by map. Scroll through the destinations or use the arrow keys to browse. Press **Set as next map** to confirm. The camp changes to match: picking Bug Jungle turns all three yards into jungle clearings. In co-op the host picks and everyone follows.
 - **TRADE SAMPLES:** the button under the camp card opens the exchange, which shows each trade with currency icons: what you give, an arrow, and what you get. Sell samples (10 credits each) or Super Samples (250 credits each), or buy either with credits at a 15% loss (10 samples cost 118 credits, 1 Super Sample costs 295).
 - **Deployment Buggy:** board the buggy to head out. In co-op the host drives and everyone else rides along.
 - Each tent has its own music.
+
+### Career progression
+
+Your badge floats above your trooper in camp and appears beside your squad name during missions. The number is your level. The metal changes every 100 levels, the top marks track tens and the rim lights up with each level. Click your framed portrait to open **Career** in Trooper Stats and see your EXP, total kills, rounds survived and highest round. Use **All Classes** or a class tab for detailed records.
+
+You start at level 1. Each promotion costs **500 + 10 × your current level** EXP. The first costs 510 EXP. Surplus carries over until level 999.
+
+At mission end you earn 1 EXP per 50 kills, 1 per 200 assists, 5 per round survived and 1 per 50 samples you picked up, including those you spent. Each category counts full groups within that mission. Your first Easter egg victory earns 2,000 extra EXP once per career.
+
+On first load, older saves receive 1 EXP per 50 lifetime kills and 5 per round survived across all classes. Open Trooper Stats to see your starting level.
+
+| Levels | Badge | Levels | Badge |
+|---|---|---|---|
+| 1–100 | Copper | 501–600 | Platinum |
+| 101–200 | Bronze | 601–700 | Emerald |
+| 201–300 | Silver | 701–800 | Ruby |
+| 301–400 | Gold | 801–900 | Diamond |
+| 401–500 | Crystal | 901–999 | Obsidian |
 
 ### Classes
 | Class | Integrity | Speed | Grenades | Starting weapons |
@@ -93,19 +111,19 @@ See [Enemies](ENEMIES.md) for attack patterns and tips on fighting each breed.
 - A small **regroup arrow** around your trooper points to the nearest squadmate, with their name and distance, whenever you're split up (every class gets it).
 - When the squad goes down, the samples you're carrying are saved to your **sample balance**. Spend them on Suit Perks, or trade them for credits at camp.
 - **Super Samples** are rare purple pickups that come from PlunderBugs and Grophnauts. When anyone in the squad picks one up (bots too), every player gets it, and it's saved straight away.
-- Downed teammates lie on the floor and spectate. They get back up at the end of the round if anyone is still standing.
+- Downed teammates lie on the floor and spectate. If a squadmate is still standing when the round ends, downed players and bots get up with **20% of their maximum health**.
 - When the last player falls, the game doesn't pause: the bugs keep chewing on the bodies while a **Squad Down** screen plays its own music and shows everyone's stats from the Tab scoreboard, plus what you earned. Press **Enter** to head back to camp. In co-op the host confirming takes everyone back; when all friends have confirmed, a 10 second countdown starts.
 - **Emotes and phrases:** hold **I** to open an 8-slot emote wheel and let go over the one you want. **Dab**, **Thumbs Up** and **Butt Shake** (bent right over, with cheek claps) are free; **Slow Clap**, **Hip Dance**, **Macarena** and **Shimmy** cost 5 Super Samples each. Solo emotes keep looping until you move or take damage. Shooting and throwing do nothing while you emote. Keys **5 to 9** say a phrase in a speech bubble: **Lets Go**, **Thanks**, **Whooo!**, **No** and **Yes**. Friends see both in camp and on missions.
   - **Rock Paper Scissors (RPS)** and **Air Thrust** are free. Equip them in Character Customization. Hold the emote wheel key (default **I**) and release over a slot.
-  - **RPS:** hold your hand out while you wait. There’s no timeout. Move to cancel. When a second player uses RPS within 3 m, the host randomly picks a hand for each player. Everyone sees both choices. The winner gets confetti and a victory tune. The loser gets a rain cloud, drizzle and a defeat tune. Results last 5 seconds. After a draw, play again to break the tie.
-  - **Air Thrust:** a looping victory dance with a voiced callout when it starts.
+  - **RPS:** hold your hand out while you wait. After 10 seconds without a partner you play against a random hand. Move to cancel. When a second player uses RPS within 3 m, the host randomly picks a hand for each player. Speech bubbles show the hands and results. The winner gets confetti and a victory tune. The loser gets a rain cloud, drizzle and a defeat tune. Results last 5 seconds. After a draw, play again to break the tie.
+  - **Air Thrust:** a looping victory dance with the “Whooo!” callout when it starts.
 
 ### Power-ups
 Rare drops from bugs (and every Grophnaut):
 - **Double Samples:** twice the samples for 30 seconds (Super Samples aren't doubled).
 - **Instant Kill:** every hit kills for 30 seconds (except the Grophnaut).
 - **DNA Bomb:** wipes out every bug on the field (except the Grophnaut).
-- **Max Ammo:** refills ammo and grenades for the squad.
+- **Max Ammo:** fills reserve ammo and grenades for the squad. Reload before collecting it to start with a full magazine and full reserves. A reload already in progress continues.
 - **Full Heal:** restores the whole squad's integrity.
 
 ### Resupply
